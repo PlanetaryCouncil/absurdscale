@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Absurd Scale</title>
+<meta name="description" content="How absurd is it? And when it is satire, does the satire hold up? Absurdity is what you measure; satire is the instrument.">
+<style>
+:root{color-scheme:light dark;--fg:#1b1b1f;--muted:#5d5d66;--line:#d9d9de;--bg:#fbfaf8;--card:#fff;--accent:#d84315;--neg:#6b6b75}
+@media (prefers-color-scheme:dark){:root{--fg:#ececf0;--muted:#a0a0aa;--line:#33333a;--bg:#121214;--card:#1b1b1f;--accent:#ffab91;--neg:#8a8a95}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:clamp(40px,9vw,72px);letter-spacing:-.04em;line-height:1;margin:0 0 12px}
+h2{font-size:22px;margin:48px 0 12px;letter-spacing:-.01em}
+h3{font-size:19px;margin:6px 0 8px;line-height:1.3}
+p{margin:0 0 12px}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+.lede{font-size:19px;color:var(--muted);max-width:42em}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;font-size:15px}
+.ladder{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.rung{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--card)}
+.rung b{font-variant-numeric:tabular-nums;color:var(--accent)}
+.rung.special b{color:var(--neg)}
+.rung small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.filters button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 12px;cursor:pointer}
+.filters button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:20px;margin:0 0 20px}
+.meta{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.score{display:inline-block;font-weight:600;color:var(--accent)}
+.score.neg{color:var(--neg)}
+.shot{display:block;margin:14px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;max-height:440px}
+.shot img{display:block;width:100%;height:auto}
+pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:13.5px;line-height:1.5;margin:12px 0}
+.history{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:14px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0;font-size:15px}dt{color:var(--muted)}dd{margin:0}
+.notes td,.notes th{border-top:1px solid var(--line);padding:8px 10px 8px 0;text-align:left;vertical-align:top;font-size:15px}.notes{border-collapse:collapse;width:100%}
+.err{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>The Absurd Scale</h1>
+<p class="lede">Absurdity is what you measure. Satire is the instrument. When reality already says it straight, the instrument fails: <b>409 Inadequate satire</b>.</p>
+<nav>
+<a href="#scale">The scale</a>
+<a href="#specimens">Specimens</a>
+<a href="#satire">Satire verdicts</a>
+<a href="https://github.com/PlanetaryCouncil/absurdscale">GitHub</a>
+</nav>
+</header>
+
+<section id="scale">
+<h2>The scale (draft)</h2>
+<p>How far something departs from sense. The −1 rung is the satirist's check: not everything that looks absurd is.</p>
+<div class="ladder" id="ladder"></div>
+</section>
+
+<section id="specimens">
+<h2>Specimens</h2>
+<div id="list"><p>Loading…</p></div>
+</section>
+
+<section id="satire">
+<h2>Satire verdicts</h2>
+<p>Satire is absurd on purpose, aimed at a target. A satire specimen gets a target and a verdict.</p>
+<table class="notes" id="verdicts"></table>
+</section>
+
+<footer>
+Sister scales: <a href="https://planetarycouncil.github.io/lovescale/">Love Scale</a> · <a href="https://planetarycouncil.github.io/sorryscale/">Sorry Scale</a> · <a href="https://laughterscale.com">Laughter Scale</a><br>
+Text drafted by AI, directed and edited by Mars Robertson. Data: <a href="specimens.json">specimens.json</a>.
+</footer>
+</div>
+
+<script>
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === 'class') n.className = v; else n.setAttribute(k, v);
+  }
+  for (const k of kids) if (k != null) n.append(k);
+  return n;
+};
+const page = f => f.replace(/\.md$/, '.html');
+const fmtScore = s => (typeof s === 'number' && s < 0 ? '−' + Math.abs(s) : String(s));
+const scoreLabel = sp => typeof sp.score === 'number' ? `${fmtScore(sp.score)}${sp.score >= 0 ? '/10' : ''} · ${sp.rung}` : `${sp.score} · ${sp.rung}`;
+const fmtDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'});
+
+function card(sp) {
+  const c = el('article', {class: 'card', id: sp.id});
+  c.append(el('div', {class: 'meta'}, `Specimen ${sp.number} · ${fmtDate(sp.date)}` + (sp.author ? ` · ${sp.author}` : '')));
+  c.append(el('h3', {}, el('a', {href: page(sp.file)}, sp.title)));
+  c.append(el('div', {class: 'score' + (typeof sp.score !== 'number' || sp.score < 0 ? ' neg' : '')}, scoreLabel(sp)));
+  if (sp.screenshot) c.append(el('a', {class: 'shot', href: sp.screenshot}, el('img', {src: sp.screenshot, alt: 'Screenshot: ' + sp.title, loading: 'lazy'})));
+  if (sp.summary) c.append(el('p', {}, sp.summary));
+  if (typeof sp.score === 'number') {
+    const lines = [`Score: ${fmtScore(sp.score)}/10 — ${sp.rung}`, `Reason: ${sp.reason}`];
+    if (sp.notHigherBecause && sp.score < 10) lines.push(`Why not ${sp.score + 1}: ${sp.notHigherBecause}`);
+    c.append(el('pre', {}, lines.join('\n')));
+  }
+  const dl = el('dl');
+  if (sp.quote) dl.append(el('dt', {}, 'Text'), el('dd', {}, '\u201c' + sp.quote + '\u201d'));
+  const st = sp.satire || {};
+  if (st.target) dl.append(el('dt', {}, 'Target'), el('dd', {}, st.target));
+  if (st.verdict) dl.append(el('dt', {}, 'Satire verdict'), el('dd', {}, st.verdict));
+  if (st.authorView) dl.append(el('dt', {}, 'Author'), el('dd', {}, st.authorView));
+  if (st.aiView) dl.append(el('dt', {}, 'AI'), el('dd', {}, st.aiView));
+  if (dl.children.length) c.append(dl);
+  const links = [el('a', {href: page(sp.file)}, 'Full record →')];
+  c.append(el('p', {}, ...links));
+  return c;
+}
+
+fetch('specimens.json').then(r => r.json()).then(d => {
+  const ladder = document.getElementById('ladder');
+  for (const m of d.specialMarks || []) ladder.append(el('div', {class: 'rung special'}, el('b', {}, fmtScore(m.mark)), ' ', m.name, el('small', {}, m.meaning)));
+  for (const r of d.rungs) ladder.append(el('div', {class: 'rung'}, el('b', {}, String(r.score)), ' ', r.name, el('small', {}, r.meaning)));
+  const specs = [...d.specimens].sort((a, b) => b.number.localeCompare(a.number));
+  document.getElementById('list').replaceChildren(...specs.map(card));
+  document.getElementById('verdicts').replaceChildren(...(d.satireVerdicts || []).map(v => el('tr', {}, el('th', {}, v.verdict), el('td', {}, v.meaning))));
+}).catch(e => {
+  document.getElementById('list').replaceChildren(el('p', {class: 'err'}, 'Could not load specimens.json: ' + e.message));
+});
+</script>
+</body>
+</html>

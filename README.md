@@ -1,0 +1,82 @@
+# The Absurd Scale
+
+How absurd is it? And when it's satire, does the satire hold up?
+
+**Absurdity is what you measure. Satire is the instrument.** When the
+instrument fails, because reality already says the thing straight, the
+satire is *inadequate*: **409** (HTTP "Conflict": the satire conflicts with
+the current state of reality).
+
+Site: https://planetarycouncil.github.io/absurdscale/
+
+Text drafted by AI, directed and edited by Mars Robertson.
+
+## Specimens
+
+- [001 — Visualisation techniques help grow up limbs in Gaza](specimens/001-visualisation-limbs.md) — 4/10, Absurd · satire verdict: U (open)
+
+## The scale (draft)
+
+The score measures **how far something departs from sense**. Names and
+rungs are provisional. Some rung names are adapted from a ChatGPT draft.
+
+| Score | Name | Meaning |
+| --- | --- | --- |
+| U | Unevaluated | Not yet rated. |
+| −1 | Not absurd | Looks ridiculous, but has a sound reason once you know the context. |
+| 0 | Sensible | Makes sense on its own terms. |
+| 1 | Odd | Unusual, harmless. |
+| 2 | Peculiar | Makes you look twice. |
+| 3 | Questionable | The logic has a gap. |
+| 4 | Absurd | The logic fails, plainly, to anyone. |
+| 5 | Institutionally absurd | Absurd, and official: sanctioned, repeated, defended. |
+| 6 | Beyond irony | Irony can add nothing to it. |
+| 7 | Poe territory | Without a signal, indistinguishable from parody ([Poe's law](https://en.wikipedia.org/wiki/Poe%27s_law)). |
+| 8 | Reality outruns satire | The real thing is more absurd than the parody. |
+| 9 | Satire inadequate | No satire can match it. 409. |
+| 10 | Total satirical collapse | Reserved. Leave room at the top. |
+
+Rating shape, as on the [Love Scale](https://github.com/PlanetaryCouncil/lovescale)
+and [Sorry Scale](https://github.com/PlanetaryCouncil/sorryscale):
+
+```
+Score: 4/10 — Absurd
+Reason: <one sentence>
+Why not 5: <what keeps it from the next level>
+```
+
+### Satire specimens
+
+Satire is absurd **on purpose**, aimed at a target. So a satire specimen gets
+two extra fields:
+
+- **Target**: what it hits. If the target can't be named, say so.
+- **Satire verdict**:
+  - **Lands**: the target is visible and the absurdity exposes it.
+  - **Non-obvious**: works, but the reader has to do the work.
+  - **Unclear target**: absurd, but aimed at nothing in particular.
+  - **409 Inadequate**: reality already says it straight, so the satire adds nothing.
+  - **U**: open.
+
+The −1 rung is the check on the satirist's own bias. Not everything that
+looks absurd is.
+
+## Structure
+
+| Path | What |
+| --- | --- |
+| `index.html` | The browsable site (GitHub Pages, no build step). |
+| `specimens.json` | Scale and specimen data; the site renders from it. |
+| `specimens/NNN-*.md` | Full record of each specimen, with screenshot. |
+
+## Publishing
+
+GitHub Pages serves `main` as-is. Add a specimen: Markdown file and
+screenshot in `specimens/`, an entry in `specimens.json`, a line in this
+README. Push. Done.
+
+## Sister scales
+
+[Love Scale](https://planetarycouncil.github.io/lovescale/) ·
+[Sorry Scale](https://planetarycouncil.github.io/sorryscale/) ·
+[Laughter Scale](https://laughterscale.com)
