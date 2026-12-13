@@ -3,28 +3,95 @@
   "measures": "How far something departs from sense. For satire, also whether the satire holds up.",
   "namesProvisional": true,
   "specialMarks": [
-    {"mark": "U", "name": "Unevaluated", "meaning": "Not yet rated."},
-    {"mark": -1, "name": "Not absurd", "meaning": "Looks ridiculous, but has a sound reason once you know the context."}
+    {
+      "mark": "U",
+      "name": "Unevaluated",
+      "meaning": "Not yet rated."
+    },
+    {
+      "mark": -1,
+      "name": "Not absurd",
+      "meaning": "Looks ridiculous, but has a sound reason once you know the context."
+    }
   ],
   "rungs": [
-    {"score": 0, "name": "Sensible", "meaning": "Makes sense on its own terms."},
-    {"score": 1, "name": "Odd", "meaning": "Unusual, harmless."},
-    {"score": 2, "name": "Peculiar", "meaning": "Makes you look twice."},
-    {"score": 3, "name": "Questionable", "meaning": "The logic has a gap."},
-    {"score": 4, "name": "Absurd", "meaning": "The logic fails, plainly, to anyone."},
-    {"score": 5, "name": "Institutionally absurd", "meaning": "Absurd, and official: sanctioned, repeated, defended."},
-    {"score": 6, "name": "Beyond irony", "meaning": "Irony can add nothing to it."},
-    {"score": 7, "name": "Poe territory", "meaning": "Without a signal, indistinguishable from parody."},
-    {"score": 8, "name": "Reality outruns satire", "meaning": "The real thing is more absurd than the parody."},
-    {"score": 9, "name": "Satire inadequate", "meaning": "No satire can match it. 409."},
-    {"score": 10, "name": "Total satirical collapse", "meaning": "Reserved. Leave room at the top."}
+    {
+      "score": 0,
+      "name": "Sensible",
+      "meaning": "Makes sense on its own terms."
+    },
+    {
+      "score": 1,
+      "name": "Odd",
+      "meaning": "Unusual, harmless."
+    },
+    {
+      "score": 2,
+      "name": "Peculiar",
+      "meaning": "Makes you look twice."
+    },
+    {
+      "score": 3,
+      "name": "Questionable",
+      "meaning": "The logic has a gap."
+    },
+    {
+      "score": 4,
+      "name": "Absurd",
+      "meaning": "The logic fails, plainly, to anyone."
+    },
+    {
+      "score": 5,
+      "name": "Institutionally absurd",
+      "meaning": "Absurd, and official: sanctioned, repeated, defended."
+    },
+    {
+      "score": 6,
+      "name": "Beyond irony",
+      "meaning": "Irony can add nothing to it."
+    },
+    {
+      "score": 7,
+      "name": "Poe territory",
+      "meaning": "Without a signal, indistinguishable from parody."
+    },
+    {
+      "score": 8,
+      "name": "Reality outruns satire",
+      "meaning": "The real thing is more absurd than the parody."
+    },
+    {
+      "score": 9,
+      "name": "Satire inadequate",
+      "meaning": "No satire can match it. 409."
+    },
+    {
+      "score": 10,
+      "name": "Total satirical collapse",
+      "meaning": "Reserved. Leave room at the top."
+    }
   ],
   "satireVerdicts": [
-    {"verdict": "Lands", "meaning": "The target is visible and the absurdity exposes it."},
-    {"verdict": "Non-obvious", "meaning": "Works, but the reader has to do the work."},
-    {"verdict": "Unclear target", "meaning": "Absurd, but aimed at nothing in particular."},
-    {"verdict": "409 Inadequate", "meaning": "Reality already says it straight, so the satire adds nothing."},
-    {"verdict": "U", "meaning": "Open."}
+    {
+      "verdict": "Lands",
+      "meaning": "The target is visible and the absurdity exposes it."
+    },
+    {
+      "verdict": "Non-obvious",
+      "meaning": "Works, but the reader has to do the work."
+    },
+    {
+      "verdict": "Unclear target",
+      "meaning": "Absurd, but aimed at nothing in particular."
+    },
+    {
+      "verdict": "409 Inadequate",
+      "meaning": "Reality already says it straight, so the satire adds nothing."
+    },
+    {
+      "verdict": "U",
+      "meaning": "Open."
+    }
   ],
   "specimens": [
     {
@@ -47,6 +114,25 @@
       "summary": "Regrowth isn't absurd (axolotls do it); visualisation as the mechanism is. The absurdity sits in one word.",
       "screenshot": "specimens/001-visualisation-limbs.webp",
       "file": "specimens/001-visualisation-limbs.md"
+    },
+    {
+      "id": "002-the-briefing",
+      "number": "002",
+      "date": "2026-12-13",
+      "title": "The Briefing (Department of Inadequate Satire)",
+      "author": "Mars Robertson",
+      "score": "U",
+      "rung": "Unevaluated",
+      "reason": "The absurdity score depends on what is real; only exhibit C is solidly documented.",
+      "satire": {
+        "target": "Dehumanising rhetoric from officials, and the audience (sheep) that absorbs it without review.",
+        "verdict": "U",
+        "authorView": "Not sure whether it is properly observed.",
+        "aiView": "409 for A and C if primary sources confirm the wording. B is a paraphrase. D is the satirical move (\"terrorists\" swapped for \"Arabs\"): it lands for readers who know the real line, and misleads those who don't."
+      },
+      "summary": "Four 'exhibits' under review. Checked: C is real (Herzog, Oct 2023); A is reported (Lieberman 2018, others); B is a paraphrase; D has no match and is the satirical twist.",
+      "screenshot": "specimens/002-the-briefing.webp",
+      "file": "specimens/002-the-briefing.md"
     }
   ]
 }

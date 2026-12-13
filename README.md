@@ -14,6 +14,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 ## Specimens
 
 - [001 — Visualisation techniques help grow up limbs in Gaza](specimens/001-visualisation-limbs.md) — 4/10, Absurd · satire verdict: U (open)
+- [002 — The Briefing (Department of Inadequate Satire)](specimens/002-the-briefing.md) — U · exhibits checked: one real, one reported, one paraphrase, one satirical swap
 
 ## The scale (draft)
 
