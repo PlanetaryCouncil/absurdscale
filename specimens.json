@@ -123,16 +123,20 @@
       "author": "Mars Robertson",
       "score": "U",
       "rung": "Unevaluated",
-      "reason": "The absurdity score depends on what is real; only exhibit C is solidly documented.",
+      "reason": "Left for the author; three of four exhibits now trace to a real speaker.",
       "satire": {
-        "target": "Dehumanising rhetoric from officials, and the audience (sheep) that absorbs it without review.",
+        "target": "Dehumanising rhetoric, from officials and from the street, and the audience (sheep) that absorbs it without review.",
         "verdict": "U",
         "authorView": "Not sure whether it is properly observed.",
-        "aiView": "409 for A and C if primary sources confirm the wording. B is a paraphrase. D is the satirical move (\"terrorists\" swapped for \"Arabs\"): it lands for readers who know the real line, and misleads those who don't."
+        "aiView": "409 candidate: A, C and D are reality, quoted (D from a street interview, not an official). B is a paraphrase in quotation marks."
       },
-      "summary": "Four 'exhibits' under review. Checked: C is real (Herzog, Oct 2023); A is reported (Lieberman 2018, others); B is a paraphrase; D has no match and is the satirical twist.",
+      "summary": "Four 'exhibits' under review. Checked: C is real (Herzog, Oct 2023); A is reported (Lieberman 2018, others); D was said on camera by a member of the public (video at 4:09); B is a paraphrase. First version wrongly called D invented.",
       "screenshot": "specimens/002-the-briefing.webp",
-      "file": "specimens/002-the-briefing.md"
+      "file": "specimens/002-the-briefing.md",
+      "sourceScreenshot": "specimens/002-exhibit-d-source.webp",
+      "links": {
+        "exhibitD": "https://youtu.be/hLQbPCvV8W8?t=249"
+      }
     }
   ]
 }
