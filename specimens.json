@@ -137,6 +137,26 @@
       "links": {
         "exhibitD": "https://youtu.be/hLQbPCvV8W8?t=249"
       }
+    },
+    {
+      "id": "003-leave-the-room",
+      "number": "003",
+      "date": "2026-12-13",
+      "title": "Please remember to leave the room when leaving",
+      "author": "Mars Robertson",
+      "quote": "please remember to leave the room when leaving",
+      "score": 2,
+      "rung": "Peculiar",
+      "reason": "An instruction to do the one thing you can't avoid; it makes you look twice.",
+      "notHigherBecause": "The logic has no gap. It's a tautology (true by definition), not a contradiction.",
+      "satire": {
+        "target": "Over-instruction: the voice of signage and system prompts, reminding you of what you'd do anyway. A reading, not settled.",
+        "verdict": "U",
+        "authorView": "Earlier draft: \"feel free to leave the room when leaving\" (permission); this one is the reminder.",
+        "aiView": "Lands, lightly. Everyday target, nothing at stake; puns on the Love Scale's \"Leave room at the top\"."
+      },
+      "summary": "Two registers of the same empty instruction: permission (\"feel free to\") and reminder (\"please remember to\").",
+      "file": "specimens/003-leave-the-room.md"
     }
   ]
 }
