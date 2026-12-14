@@ -179,6 +179,27 @@
       "screenshot": "specimens/004-bbc-spared-viewers.webp",
       "file": "specimens/004-bbc-spared-viewers.md",
       "sourceScreenshot": "specimens/004-ai-explains-reading.webp"
+    },
+    {
+      "id": "005-third-party-content",
+      "number": "005",
+      "date": "2026-12-14",
+      "title": "Similarity to third-party content",
+      "author": "Mars Robertson",
+      "quote": "We're so sorry, but the image we created may violate our guardrails concerning similarity to third-party content.",
+      "score": 3,
+      "rung": "Questionable",
+      "reason": "A satire about withholding images gets its next image withheld, for a reason that doesn't match the prompt.",
+      "notHigherBecause": "The mechanism is probably mundane (likely a BBC logo caught by a trademark filter), so the logic may not fail at all.",
+      "satire": {
+        "target": "Trigger line \"Israel = good / Hamas = bad / Simple\": reduction of a war to two equations. The refusal itself is found, not aimed.",
+        "verdict": "U",
+        "authorView": "Caption: \"Moral inversion.\" Reaction: \"LOL\".",
+        "aiView": "Situational irony, not logical absurdity. Possible −1: a logo filter would be a sound reason. Untested."
+      },
+      "summary": "Sequel to 004. The chat made a poster ('Director of Viewer Well-Being'); the next image was withheld 'for similarity to third-party content'. The refusal re-enacts the subject. Score proposed by the AI.",
+      "screenshot": "specimens/005-third-party-content.webp",
+      "file": "specimens/005-third-party-content.md"
     }
   ]
 }

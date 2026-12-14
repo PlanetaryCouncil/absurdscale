@@ -69,6 +69,13 @@ came from knowing the author, not from the sentence. To a stranger, the same
 line reads as a view. That's Poe's law, and it's also the risk of quoting
 the line alone: keep it with this record.
 
+## Sequel
+
+The chat turned the line into a poster, and the next image was refused for
+"similarity to third-party content". See [005](005-third-party-content.md).
+The poster bears on the verdict above: the image model read the line as
+satire and named the target, though with the conversation as context.
+
 ## Context
 
 The BBC's Gaza coverage has drawn bias complaints from several directions:
