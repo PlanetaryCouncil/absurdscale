@@ -215,8 +215,8 @@
       "satire": {
         "target": "Read as satire of PIP: misfires (PIP scores daily living, not focus at work). Read as satire of the 'everyone's gaming disability benefits' story: lands.",
         "verdict": "U",
-        "authorView": "\"When the system is fraudulent one needs to have a reasonable adjustment.\" Feels legitimate: \"I think it's reasonable.\"",
-        "aiView": "Lands as satire of the fraud story; unclear target as satire of PIP. Not 409, not Poe: Grok read it as 'pure satire' at once."
+        "authorView": "409: \"It's inadequate satire because it has to be regulated… because that's how you do it.\" Also: \"When the system is fraudulent one needs to have a reasonable adjustment.\"",
+        "aiView": "Not 409 for PIP itself: the mechanism is wrong. Could be 409 for the fraud story, given one sourced official quote. Grok's 'pure satire' was likely cued by the footer."
       },
       "summary": "A flamingo claims 12 PIP points for finding it hard to focus at work. Premise check: PIP doesn't score that, so the flamingo gets zero. Best line: 'the independence payment that makes you dependent'. Score proposed by the AI.",
       "screenshot": "specimens/006-arse-syndrome.webp",

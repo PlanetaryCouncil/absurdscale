@@ -52,6 +52,11 @@ The score is the AI's proposal. The author decides.
 you so itself (a ™ on "ARSE", a Department of Inadequate Satire footer). That
 sets it apart from 004, which had no marker at all.
 
+The author's guess: *"Maybe because there was the word satire in the bottom.
+Maybe that's prompted the satire."* Likely right. The footer is a marker,
+and Grok had it. So Grok's quick reading doesn't show the poster reads as
+satire without one. A test: send the poster with the footer cropped off.
+
 ## The premise check: the flamingo wouldn't qualify
 
 The poster's engine is "perfectly able in daily life" → "12 PIP points".
@@ -96,6 +101,17 @@ borrows a story many people have already heard told straight.
 check: the name says independence, and the payment is a dependency. That's
 a real tension in the naming, as with 002's point about names, and it
 holds whatever you think of the claimants.
+
+**The author's verdict: 409.** *"It's inadequate satire because it has to be
+regulated. It's inadequate satire because that's how you do it."* That is,
+the system already works like this, so the satire adds nothing.
+
+AI view (Claude, drafting this record): the 409 doesn't survive the premise
+check above. A 409 needs reality to say the thing straight. For PIP itself,
+"that's how you do it" isn't true: focus at work scores nothing. A 409 could
+hold for the *fraud story* if someone in office has said, more or less
+straight, that claiming has become the rational choice. I don't have a
+verified quote, so this stays open. One sourced quote would settle it.
 
 **Satire verdict: U (open).** AI view (Claude, drafting this record):
 **Lands** as satire of the welfare-fraud story; **Unclear target** if read as
