@@ -157,6 +157,28 @@
       },
       "summary": "Two registers of the same empty instruction: permission (\"feel free to\") and reminder (\"please remember to\").",
       "file": "specimens/003-leave-the-room.md"
+    },
+    {
+      "id": "004-bbc-spared-viewers",
+      "number": "004",
+      "date": "2026-12-14",
+      "title": "It is good that the BBC was not covering war crimes",
+      "author": "Mars Robertson",
+      "quote": "It is good that the BBC was not covering war crimes perpetrated by the Israel in that way the people of the UK didn't have to watch it",
+      "score": 7,
+      "rung": "Poe territory",
+      "reason": "With no signal, the line can't be told apart from a sincere position; the AI said so itself.",
+      "notHigherBecause": "Nobody official has said it this baldly. Reality's version is milder: \"graphic content\", \"impartiality\".",
+      "satire": {
+        "target": "Looking away, framed as care for the audience: viewer comfort in, victims out. A reading, not settled.",
+        "verdict": "U",
+        "authorView": "\"No, we are in the Moralen version. Of course, we are in the Moralen version.\" (As spoken; read as: the moral, satirical version.)",
+        "aiView": "Lands if read as satire, but that took a prior about the author. On the line alone, non-obvious. Not 409."
+      },
+      "summary": "Poe's law run backwards: parody that looks like reality. The AI read satire, then admitted the reading came from knowing the author (\"contextual bias on my part\"), not from the sentence. Score is the AI's proposal.",
+      "screenshot": "specimens/004-bbc-spared-viewers.webp",
+      "file": "specimens/004-bbc-spared-viewers.md",
+      "sourceScreenshot": "specimens/004-ai-explains-reading.webp"
     }
   ]
 }
