@@ -200,6 +200,28 @@
       "summary": "Sequel to 004. The chat made a poster ('Director of Viewer Well-Being'); the next image was withheld 'for similarity to third-party content'. The refusal re-enacts the subject. Score proposed by the AI.",
       "screenshot": "specimens/005-third-party-content.webp",
       "file": "specimens/005-third-party-content.md"
+    },
+    {
+      "id": "006-arse-syndrome",
+      "number": "006",
+      "date": "2026-12-14",
+      "title": "ARSE Syndrome (Adaptive Response to Systemic Exploitation)",
+      "author": "Mars Robertson",
+      "quote": "It would be irrational not to become disabled in the system.",
+      "score": 4,
+      "rung": "Absurd",
+      "reason": "\"It would be irrational not to become disabled\" inverts the purpose of a disability benefit, plainly.",
+      "notHigherBecause": "No institution says it or rewards it; under PIP's own criteria the flamingo's profile scores nothing.",
+      "satire": {
+        "target": "Read as satire of PIP: misfires (PIP scores daily living, not focus at work). Read as satire of the 'everyone's gaming disability benefits' story: lands.",
+        "verdict": "U",
+        "authorView": "\"When the system is fraudulent one needs to have a reasonable adjustment.\" Feels legitimate: \"I think it's reasonable.\"",
+        "aiView": "Lands as satire of the fraud story; unclear target as satire of PIP. Not 409, not Poe: Grok read it as 'pure satire' at once."
+      },
+      "summary": "A flamingo claims 12 PIP points for finding it hard to focus at work. Premise check: PIP doesn't score that, so the flamingo gets zero. Best line: 'the independence payment that makes you dependent'. Score proposed by the AI.",
+      "screenshot": "specimens/006-arse-syndrome.webp",
+      "file": "specimens/006-arse-syndrome.md",
+      "sourceScreenshot": "specimens/006-grok-reads-satire.webp"
     }
   ]
 }
