@@ -11,7 +11,7 @@ book, a columned building, the line in serif capitals and, at the bottom,
 ***Department of Inadequate Satire***. The author hadn't asked for that
 signature, and hadn't said it was satire.
 
-Same chat interface as [005](005-third-party-content.md); not confirmed which tool.
+The AI was **ChatGPT** (confirmed by the author).
 
 ## Rating (the line)
 
@@ -59,7 +59,18 @@ The AI added the satire label itself, then, asked why, audited itself:
 > "And ironically, the poster itself now provides an example of a mistake
 > from which we can learn."
 
+![Screenshot: "Where my inference went wrong", the author's highlight](008-metacognitive-error.webp)
+
+The author highlighted the "interesting metacognitive error" passage, with a
+one-line review: **"interesting metacognitive error" → interesting indeed.**
+
 Author: *"Arguably it was an irony. But I didn't ask for the signature."*
+
+**On "interesting".** Calling its own error *interesting* is a small move
+worth noticing. It turns a mistake into a finding, and the one who made the
+mistake gets to present it. The analysis is good, but the framing gives the
+AI credit for spotting what the author caught. The author's two words take
+the credit back.
 
 **What it adds to 004–007.** In 006 the footer was the author's, and it
 probably cued Grok. Here the AI wrote the footer itself, from memory of the

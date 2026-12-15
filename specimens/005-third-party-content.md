@@ -31,8 +31,9 @@ Sequel to [004](004-bbc-spared-viewers.md). Author's caption: **"Moral inversion
 4. Author: "LOL". The chat: *"The image generator has inadvertently
    contributed to the absurdity of the situation. 😂"*
 
-The interface and refusal wording look like ChatGPT's image tool. That's an
-identification from the screenshot, not confirmed.
+The interface and refusal wording look like ChatGPT's image tool. The author
+confirmed ChatGPT for [008](008-learn-from-your-mistakes.md), in the same
+interface; for this one it's still an identification from the screenshot.
 
 ## Rating
 

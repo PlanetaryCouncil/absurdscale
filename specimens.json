@@ -262,12 +262,13 @@
       "satire": {
         "target": "Depends on who 'your' is: clients paying for the learning curve (joke), or predecessors whose failures are documented (serious pitch).",
         "verdict": "U",
-        "authorView": "\"Arguably it was an irony. But I didn't ask for the signature.\"",
+        "authorView": "\"Arguably it was an irony. But I didn't ask for the signature.\" On the self-audit: \"'interesting metacognitive error' → interesting indeed.\"",
         "aiView": "The AI added a 'Department of Inadequate Satire' signature unasked, from memory of the author, then called it 'contextual intelligence became contextual bias'. A satire marker can be evidence about the reader."
       },
-      "summary": "Asked for a poster, the AI signed it 'Department of Inadequate Satire' without being asked. Same error as 004, now printed on the output. The line performed itself: the author learned from the AI's mistake.",
+      "summary": "Asked for a poster, ChatGPT signed it 'Department of Inadequate Satire' without being asked, then called its own mistake 'an interesting metacognitive error'. Same error as 004, now printed on the output. The line performed itself.",
       "screenshot": "specimens/008-learn-from-your-mistakes.webp",
-      "file": "specimens/008-learn-from-your-mistakes.md"
+      "file": "specimens/008-learn-from-your-mistakes.md",
+      "sourceScreenshot": "specimens/008-metacognitive-error.webp"
     }
   ]
 }
