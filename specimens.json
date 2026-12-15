@@ -222,6 +222,31 @@
       "screenshot": "specimens/006-arse-syndrome.webp",
       "file": "specimens/006-arse-syndrome.md",
       "sourceScreenshot": "specimens/006-grok-reads-satire.webp"
+    },
+    {
+      "id": "007-joint-commission",
+      "number": "007",
+      "date": "2026-12-14",
+      "title": "Joint Commission, Master of the Rolls",
+      "author": "Mars Robertson",
+      "quote": "Master of the Rolls legalised cannabis already @grok?",
+      "score": 4,
+      "rung": "Absurd",
+      "reason": "The literal claim, a senior judge legalising cannabis and smoking it in court, fails plainly to anyone.",
+      "notHigherBecause": "Nobody official says or does it; the absurdity is built, not sanctioned.",
+      "satire": {
+        "target": "Hedged, non-binding official guidance on AI for litigants in person ('may' statements). Carried by the post text more than the image.",
+        "verdict": "U",
+        "authorView": "\"Pure satire? Sorry bro, I've recently established DIS… #satire is indistinguishable (or maybe squishable) from reality.\"",
+        "aiView": "Pun lands; critique non-obvious. Grok read satire with no marker: distance from plausible did the marker's work. −1 check: 'not binding but may be taken into account' is standard soft-law wording."
+      },
+      "summary": "Joint = cigarette and jointly issued; Rolls = parchment and rolling. Grok checked the facts (Birss is Master of the Rolls, confirmed), called it satire, then gave its method: 'exaggeration of incongruity'. With 004 and 006: distance from plausible does the work of a satire marker.",
+      "screenshot": "specimens/007-joint-commission.webp",
+      "file": "specimens/007-joint-commission.md",
+      "sourceScreenshot": "specimens/007-grok-satire-method.webp",
+      "links": {
+        "grok": "https://x.com/grok/status/2132701550074065328"
+      }
     }
   ]
 }
