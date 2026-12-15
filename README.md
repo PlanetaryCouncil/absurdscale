@@ -20,6 +20,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [005 — Similarity to third-party content](specimens/005-third-party-content.md) — 3/10, Questionable (proposed) · sequel to 004 · satire verdict: U (open)
 - [006 — ARSE Syndrome (Adaptive Response to Systemic Exploitation)](specimens/006-arse-syndrome.md) — 4/10, Absurd (proposed) · satire verdict: U (open)
 - [007 — Joint Commission, Master of the Rolls](specimens/007-joint-commission.md) — 4/10, Absurd (proposed) · satire verdict: U (open)
+- [008 — We do not have experience, but we will learn from your mistakes](specimens/008-learn-from-your-mistakes.md) — 2/10, Peculiar (proposed) · satire verdict: U (open)
 
 ## The scale (draft)
 
