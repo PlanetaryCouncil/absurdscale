@@ -157,6 +157,31 @@
       },
       "summary": "Two registers of the same empty instruction: permission (\"feel free to\") and reminder (\"please remember to\").",
       "file": "specimens/003-leave-the-room.md"
+    },
+    {
+      "id": "004-dry-clothes-in-water",
+      "number": "004",
+      "date": "2026-12-17",
+      "title": "You cannot dry clothes in water",
+      "author": "Mars Robertson",
+      "quote": "Someone should tell them that you cannot dry clothes in water",
+      "score": 2,
+      "rung": "Peculiar",
+      "reason": "A true statement of the obvious, placed under a picture where it is somehow necessary; it makes you look twice.",
+      "notHigherBecause": "The logic has no gap. Clothes do not dry in water; nobody in the picture thinks they do.",
+      "satire": {
+        "target": "Advice from a distance: the commentator who sees a catastrophe and contributes a fact. A reading, not settled.",
+        "verdict": "U",
+        "authorView": "Both laughable and absurd.",
+        "aiView": "409 candidate: the photograph already says it straight. The scene itself is −1, Not absurd: there is nowhere dry to hang the laundry."
+      },
+      "summary": "Laundry on a line over floodwater in a displacement camp in Al-Mawasi, Gaza, after rain. The sentence is peculiar; the laundry is not absurd at all. Photograph described, not reproduced.",
+      "file": "specimens/004-dry-clothes-in-water.md",
+      "crossPost": {
+        "label": "Also on the Laughter Scale",
+        "title": "Specimen 036 (2/11)",
+        "url": "https://laughterscale.com/specimen/036/"
+      }
     }
   ]
 }

@@ -16,6 +16,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [001 — Visualisation techniques help grow up limbs in Gaza](specimens/001-visualisation-limbs.md) — 4/10, Absurd · satire verdict: U (open)
 - [002 — The Briefing (Department of Inadequate Satire)](specimens/002-the-briefing.md) — U · exhibits checked: three trace to real speakers, one paraphrase
 - [003 — Please remember to leave the room when leaving](specimens/003-leave-the-room.md) — 2/10, Peculiar · satire verdict: U (open)
+- [004 — You cannot dry clothes in water](specimens/004-dry-clothes-in-water.md) — 2/10, Peculiar (the scene: −1, Not absurd) · satire verdict: U (open) · also on [Laughter Scale 036](https://laughterscale.com/specimen/036/)
 
 ## The scale (draft)
 
