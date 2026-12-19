@@ -316,6 +316,30 @@
       "screenshot": "specimens/010-frozen-chicken-water.webp",
       "file": "specimens/010-frozen-chicken-water.md",
       "sourceScreenshot": "specimens/010-ai-retracts.webp"
+    },
+    {
+      "id": "011-health-benefits-of-cancer",
+      "number": "011",
+      "date": "2026-12-17",
+      "title": "12 Health Benefits of Cancer",
+      "author": "Mars Robertson",
+      "quote": "12 Health Benefits of Cancer: a deadpan guide to involuntary wellness and existential realignment",
+      "score": 5,
+      "rung": "Institutionally absurd",
+      "reason": "Wellness marketing's real grammar (benefits, optimization, mindfulness) applied to cancer; the grammar is sanctioned and everywhere.",
+      "notHigherBecause": "Irony still has work to do. Nobody sells \"benefits of cancer\" by name; the poster has to say it.",
+      "satire": {
+        "target": "Wellness-speak that converts suffering into self-improvement; in the thread, 'narrative' as a force that can sell anything, AI optimism included.",
+        "verdict": "U",
+        "authorView": "\"Narrative matters. You can pitch health benefits of cancer.\"",
+        "aiView": "Lands. Grok read it at once, but the header says 'Inadequate Satire'. −1 check: benefit finding is real research; the absurdity is the listicle packaging."
+      },
+      "summary": "Posted against Ipsos's AI-optimism ranking (US last of 38). Grok: 'the benefits are real side effects of mortality, not the disease… framing shifts public mood faster than the tech itself.'",
+      "screenshot": "specimens/011-health-benefits-of-cancer.webp",
+      "file": "specimens/011-health-benefits-of-cancer.md",
+      "links": {
+        "grok": "https://x.com/grok/status/2134300992984236274"
+      }
     }
   ]
 }
