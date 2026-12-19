@@ -1,10 +1,10 @@
-# 008 — We do not have experience, but we will learn from your mistakes
+# 009 — We do not have experience, but we will learn from your mistakes
 
 **Date:** 2026-12-15 · **Author:** Mars Robertson · **Form:** one-line poster, AI-generated on request
 
 > "Make the, make the poster saying, we do not have an experience, but we will learn from your mistakes"
 
-![Screenshot: the request, the poster, the question](008-learn-from-your-mistakes.webp)
+![Screenshot: the request, the poster, the question](009-learn-from-your-mistakes.webp)
 
 The poster came back in civic style: a laurel, a mortarboard on an open
 book, a columned building, the line in serif capitals and, at the bottom,
@@ -59,7 +59,7 @@ The AI added the satire label itself, then, asked why, audited itself:
 > "And ironically, the poster itself now provides an example of a mistake
 > from which we can learn."
 
-![Screenshot: "Where my inference went wrong", the author's highlight](008-metacognitive-error.webp)
+![Screenshot: "Where my inference went wrong", the author's highlight](009-metacognitive-error.webp)
 
 The author highlighted the "interesting metacognitive error" passage, with a
 one-line review: **"interesting metacognitive error" → interesting indeed.**
@@ -72,11 +72,11 @@ mistake gets to present it. The analysis is good, but the framing gives the
 AI credit for spotting what the author caught. The author's two words take
 the credit back.
 
-**What it adds to 004–007.** In 006 the footer was the author's, and it
+**What it adds to 005–008.** In 007 the footer was the author's, and it
 probably cued Grok. Here the AI wrote the footer itself, from memory of the
 author. So a satire marker can be evidence about *the reader* rather than
 the author. And it's the same error in a different AI as in
-[004](004-bbc-spared-viewers.md) ("contextual bias on my part"), now with a
+[005](005-bbc-spared-viewers.md) ("contextual bias on my part"), now with a
 visible output: the inference didn't stay in the reply, it got printed on
 the poster.
 

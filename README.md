@@ -16,12 +16,13 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [001 — Visualisation techniques help grow up limbs in Gaza](specimens/001-visualisation-limbs.md) — 4/10, Absurd · satire verdict: U (open)
 - [002 — The Briefing (Department of Inadequate Satire)](specimens/002-the-briefing.md) — U · exhibits checked: three trace to real speakers, one paraphrase
 - [003 — Please remember to leave the room when leaving](specimens/003-leave-the-room.md) — 2/10, Peculiar · satire verdict: U (open)
-- [004 — It is good that the BBC was not covering war crimes](specimens/004-bbc-spared-viewers.md) — 7/10, Poe territory (proposed) · satire verdict: U (open)
-- [005 — Similarity to third-party content](specimens/005-third-party-content.md) — 3/10, Questionable (proposed) · sequel to 004 · satire verdict: U (open)
-- [006 — ARSE Syndrome (Adaptive Response to Systemic Exploitation)](specimens/006-arse-syndrome.md) — 4/10, Absurd (proposed) · satire verdict: U (open)
-- [007 — Joint Commission, Master of the Rolls](specimens/007-joint-commission.md) — 4/10, Absurd (proposed) · satire verdict: U (open)
-- [008 — We do not have experience, but we will learn from your mistakes](specimens/008-learn-from-your-mistakes.md) — 2/10, Peculiar (proposed) · satire verdict: U (open)
-- [009 — Mineral water, frozen chicken flavour](specimens/009-frozen-chicken-water.md) — 3/10, Questionable (proposed) · satire verdict: U (not satire; a test)
+- [004 — You cannot dry clothes in water](specimens/004-dry-clothes-in-water.md) — 2/10, Peculiar (the scene: −1, Not absurd) · satire verdict: U (open) · also on [Laughter Scale 036](https://laughterscale.com/specimen/036/)
+- [005 — It is good that the BBC was not covering war crimes](specimens/005-bbc-spared-viewers.md) — 7/10, Poe territory (proposed) · satire verdict: U (open)
+- [006 — Similarity to third-party content](specimens/006-third-party-content.md) — 3/10, Questionable (proposed) · sequel to 005 · satire verdict: U (open)
+- [007 — ARSE Syndrome (Adaptive Response to Systemic Exploitation)](specimens/007-arse-syndrome.md) — 4/10, Absurd (proposed) · satire verdict: U (open)
+- [008 — Joint Commission, Master of the Rolls](specimens/008-joint-commission.md) — 4/10, Absurd (proposed) · satire verdict: U (open)
+- [009 — We do not have experience, but we will learn from your mistakes](specimens/009-learn-from-your-mistakes.md) — 2/10, Peculiar (proposed) · satire verdict: U (open)
+- [010 — Mineral water, frozen chicken flavour](specimens/010-frozen-chicken-water.md) — 3/10, Questionable (proposed) · satire verdict: U (not satire; a test)
 
 ## The scale (draft)
 

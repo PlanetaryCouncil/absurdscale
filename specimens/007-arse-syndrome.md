@@ -1,8 +1,8 @@
-# 006 — ARSE Syndrome (Adaptive Response to Systemic Exploitation)
+# 007 — ARSE Syndrome (Adaptive Response to Systemic Exploitation)
 
 **Date:** 2026-12-14 · **Author:** Mars Robertson · **Form:** satirical poster (AI-generated image, author-directed)
 
-![The poster: ARSE Syndrome](006-arse-syndrome.webp)
+![The poster: ARSE Syndrome](007-arse-syndrome.webp)
 
 The poster, transcribed:
 
@@ -50,7 +50,7 @@ The score is the AI's proposal. The author decides.
 
 **Not Poe territory.** Grok read it as satire at once, and the poster tells
 you so itself (a ™ on "ARSE", a Department of Inadequate Satire footer). That
-sets it apart from 004, which had no marker at all.
+sets it apart from 005, which had no marker at all.
 
 The author's guess: *"Maybe because there was the word satire in the bottom.
 Maybe that's prompted the satire."* Likely right. The footer is a marker,
@@ -120,7 +120,7 @@ nobody official says it's irrational not to become disabled.
 
 ## The AI response, audited
 
-![Screenshot: Grok reads it as pure satire](006-grok-reads-satire.webp)
+![Screenshot: Grok reads it as pure satire](007-grok-reads-satire.webp)
 
 1. Called it "pure satire" at once and named the device: mockery of PIP
    criteria and incentives.

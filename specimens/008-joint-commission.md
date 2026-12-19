@@ -1,8 +1,8 @@
-# 007 — Joint Commission, Master of the Rolls
+# 008 — Joint Commission, Master of the Rolls
 
 **Date:** 2026-12-14 (posted on X) · **Author:** Mars Robertson · **Form:** pun image with a deadpan question, posted at Grok
 
-![The post: the guidance quote, the question, the image](007-joint-commission.webp)
+![The post: the guidance quote, the question, the image](008-joint-commission.webp)
 
 > "The guidance is not binding but may be taken into account by courts and tribunals during case management."
 >
@@ -61,7 +61,7 @@ a separate complaint, and it can't be judged without the document.
 
 ## The AI response, audited
 
-![Screenshot: Grok explains its satire method](007-grok-satire-method.webp)
+![Screenshot: Grok explains its satire method](008-grok-satire-method.webp)
 
 1. **First reply:** fact first. Cannabis is still illegal, and Birss
    hasn't legalised it. Then *"That image is pure satire playing on 'joint'
@@ -72,26 +72,26 @@ a separate complaint, and it can't be judged without the document.
    #satire is indistinguishable (or maybe squishable) from reality. What made
    you think it is satire? Serious question. Please analyse your satire
    method from first principles."* The same question put to the other AI in
-   [004](004-bbc-spared-viewers.md).
+   [005](005-bbc-spared-viewers.md).
 3. **Grok's method:** *"Satire starts from the gap between the exaggerated
    scene and actual UK law… The method is exaggeration of incongruity until
    the claim collapses under its own ridiculousness."*
 
-Unlike the AI in 004, Grok didn't concede anything. It didn't need to:
+Unlike the AI in 005, Grok didn't concede anything. It didn't need to:
 this time the cue was in the image, not in what it knew of the author.
 
-## What 004–007 show together
+## What 005–008 show together
 
 | Specimen | Marker in the piece | Distance from plausible | Read as satire? |
 | --- | --- | --- | --- |
-| 004 | none | small (a real editorial argument) | yes, but from knowing the author |
-| 006 | "Department of Inadequate Satire" footer | medium | yes, at once (footer likely cued it) |
-| 007 | none | large (a judge smoking in court) | yes, at once, with a stated method |
+| 005 | none | small (a real editorial argument) | yes, but from knowing the author |
+| 007 | "Department of Inadequate Satire" footer | medium | yes, at once (footer likely cued it) |
+| 008 | none | large (a judge smoking in court) | yes, at once, with a stated method |
 
-This partly answers the test proposed in 006. Without any marker, a reader
+This partly answers the test proposed in 007. Without any marker, a reader
 still spots satire when the scene is far enough from the plausible. **The
 distance does the work of the marker.** Poe's law bites when both are
-missing, as in 004.
+missing, as in 005.
 
 **Satire verdict: U (open).** AI view (Claude, drafting this record): the
 pun **lands**. The critique, that the guidance is empty hedging, sits in the

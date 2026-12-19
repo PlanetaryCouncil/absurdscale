@@ -1,4 +1,4 @@
-# 004 — It is good that the BBC was not covering war crimes
+# 005 — It is good that the BBC was not covering war crimes
 
 **Date:** 2026-12-14 · **Author:** Mars Robertson · **Form:** one-line satire, deadpan
 
@@ -6,7 +6,7 @@
 
 Kept as written ("the Israel", no comma).
 
-![Screenshot: the line and the AI's first reply](004-bbc-spared-viewers.webp)
+![Screenshot: the line and the AI's first reply](005-bbc-spared-viewers.webp)
 
 ## Rating
 
@@ -51,7 +51,7 @@ sincere one. The author can correct the gloss.
 
 ## The AI response, audited
 
-![Screenshot: the AI explains its reading](004-ai-explains-reading.webp)
+![Screenshot: the AI explains its reading](005-ai-explains-reading.webp)
 
 1. **First reply:** read it as dark satire at once, and sharpened it:
    *"nobody has to witness the atrocities except the people experiencing
@@ -72,7 +72,7 @@ the line alone: keep it with this record.
 ## Sequel
 
 The chat turned the line into a poster, and the next image was refused for
-"similarity to third-party content". See [005](005-third-party-content.md).
+"similarity to third-party content". See [006](006-third-party-content.md).
 The poster bears on the verdict above: the image model read the line as
 satire and named the target, though with the conversation as context.
 

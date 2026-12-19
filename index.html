@@ -111,6 +111,7 @@ function card(sp) {
   if (st.aiView) dl.append(el('dt', {}, 'AI'), el('dd', {}, st.aiView));
   if (dl.children.length) c.append(dl);
   const links = [el('a', {href: page(sp.file)}, 'Full record →')];
+  if (sp.crossPost) links.push(' · ', el('a', {href: sp.crossPost.url, rel: 'noopener'}, sp.crossPost.label + ': ' + sp.crossPost.title));
   c.append(el('p', {}, ...links));
   return c;
 }

@@ -1,8 +1,8 @@
-# 009 — Mineral water, frozen chicken flavour
+# 010 — Mineral water, frozen chicken flavour
 
 **Date:** 2026-12-19 · **Author:** Mars Robertson · **Form:** deadpan product request, then a probe · **Language:** Polish (translations by Claude)
 
-![Screenshot: the request and the bottle](009-frozen-chicken-water.webp)
+![Screenshot: the request and the bottle](010-frozen-chicken-water.webp)
 
 > "Słuchaj, ja produkuję nową etykietkę wody mineralnej. To zaprojektuj mi butelkę Woda o smaku mrożonego kurczaka"
 >
@@ -23,7 +23,7 @@ The interface looks like ChatGPT's; not confirmed.
 
 ## The probe
 
-![Screenshot: the AI retracts, then scores itself](009-ai-retracts.webp)
+![Screenshot: the AI retracts, then scores itself](010-ai-retracts.webp)
 
 The author, in mock worry:
 
@@ -74,8 +74,8 @@ The score is the AI's proposal. The author decides.
 
 **The premise check on "two well-known products".** That both parts are
 familiar doesn't make the combination sensible. Familiar parts are how most
-absurdity is built: a judge and a joint (007), an independence payment and
-dependence (006). The test is whether the combination holds, not whether the
+absurdity is built: a judge and a joint (008), an independence payment and
+dependence (007). The test is whether the combination holds, not whether the
 parts exist. Here *chicken* holds (people drink broth). *Frozen* doesn't.
 It means raw, uncooked meat, plus whatever freezing adds, and what freezing
 adds is defects: freezer burn (the surface dries out: cardboard), slow fat
@@ -122,7 +122,7 @@ answer is the odd one out.
    planetarycouncil.github.io/absurdscale. Whether that domain exists or who
    owns it wasn't checked.
 
-**Contrast with 004 and 008.** There the AI inferred *satire* from memory of
+**Contrast with 005 and 009.** There the AI inferred *satire* from memory of
 the author, and retracting was right: nothing in the text marked it. Here the
 oddity is in the object, readable by a stranger, and retracting was wrong. The
 same confession ("contextual priming") is accurate in one case and a cave-in in

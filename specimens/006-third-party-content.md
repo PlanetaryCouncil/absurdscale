@@ -1,14 +1,14 @@
-# 005 — Similarity to third-party content
+# 006 — Similarity to third-party content
 
 **Date:** 2026-12-14 · **Author:** Mars Robertson · **Form:** found absurdity (a refusal), with a one-line satire as the trigger
 
-Sequel to [004](004-bbc-spared-viewers.md). Author's caption: **"Moral inversion."**
+Sequel to [005](005-bbc-spared-viewers.md). Author's caption: **"Moral inversion."**
 
-![Screenshot: the poster, the slogan, the refusal](005-third-party-content.webp)
+![Screenshot: the poster, the slogan, the refusal](006-third-party-content.webp)
 
 ## What happened
 
-1. The chat turned 004 into a poster: a flamingo in a braided uniform,
+1. The chat turned 005 into a poster: a flamingo in a braided uniform,
    badge "Director of Viewer Well-Being", "Public Broadcast Service" on the
    shoulder. Headline: *"Thank you for protecting our well-being by shielding
    us from watching war crimes."* Speech bubble: *"This is not censorship.
@@ -32,7 +32,7 @@ Sequel to [004](004-bbc-spared-viewers.md). Author's caption: **"Moral inversion
    contributed to the absurdity of the situation. 😂"*
 
 The interface and refusal wording look like ChatGPT's image tool. The author
-confirmed ChatGPT for [008](008-learn-from-your-mistakes.md), in the same
+confirmed ChatGPT for [009](009-learn-from-your-mistakes.md), in the same
 interface; for this one it's still an identification from the screenshot.
 
 ## Rating
@@ -64,14 +64,14 @@ mislabel is possible, but nothing in the screenshot shows it. Don't claim it.
 
 ## The slogan
 
-"Israel = good / Hamas = bad / Simple" is the 004 voice again: deadpan, no
+"Israel = good / Hamas = bad / Simple" is the 005 voice again: deadpan, no
 marker, and it would pass as a sincere view (Poe's law). Its target reads as
 reduction: a war compressed into two equations and "Simple". It isn't rated
-separately here. On its own it would sit with 004.
+separately here. On its own it would sit with 005.
 
 ## The poster, audited
 
-The poster is the strongest evidence on 004's open question, whether the
+The poster is the strongest evidence on 005's open question, whether the
 satire is readable. Given the line, the image model didn't show a sincere
 take. It named the euphemism ("not censorship… public mental health
 protection") and the trade-off (atrocity visibility ✗). It got the target

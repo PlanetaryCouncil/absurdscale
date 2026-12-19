@@ -159,8 +159,33 @@
       "file": "specimens/003-leave-the-room.md"
     },
     {
-      "id": "004-bbc-spared-viewers",
+      "id": "004-dry-clothes-in-water",
       "number": "004",
+      "date": "2026-12-17",
+      "title": "You cannot dry clothes in water",
+      "author": "Mars Robertson",
+      "quote": "Someone should tell them that you cannot dry clothes in water",
+      "score": 2,
+      "rung": "Peculiar",
+      "reason": "A true statement of the obvious, placed under a picture where it is somehow necessary; it makes you look twice.",
+      "notHigherBecause": "The logic has no gap. Clothes do not dry in water; nobody in the picture thinks they do.",
+      "satire": {
+        "target": "Advice from a distance: the commentator who sees a catastrophe and contributes a fact. A reading, not settled.",
+        "verdict": "U",
+        "authorView": "Both laughable and absurd.",
+        "aiView": "409 candidate: the photograph already says it straight. The scene itself is −1, Not absurd: there is nowhere dry to hang the laundry."
+      },
+      "summary": "Laundry on a line over floodwater in a displacement camp in Al-Mawasi, Gaza, after rain. The sentence is peculiar; the laundry is not absurd at all. Photograph described, not reproduced.",
+      "file": "specimens/004-dry-clothes-in-water.md",
+      "crossPost": {
+        "label": "Also on the Laughter Scale",
+        "title": "Specimen 036 (2/11)",
+        "url": "https://laughterscale.com/specimen/036/"
+      }
+    },
+    {
+      "id": "005-bbc-spared-viewers",
+      "number": "005",
       "date": "2026-12-14",
       "title": "It is good that the BBC was not covering war crimes",
       "author": "Mars Robertson",
@@ -176,13 +201,13 @@
         "aiView": "Lands if read as satire, but that took a prior about the author. On the line alone, non-obvious. Not 409."
       },
       "summary": "Poe's law run backwards: parody that looks like reality. The AI read satire, then admitted the reading came from knowing the author (\"contextual bias on my part\"), not from the sentence. Score is the AI's proposal.",
-      "screenshot": "specimens/004-bbc-spared-viewers.webp",
-      "file": "specimens/004-bbc-spared-viewers.md",
-      "sourceScreenshot": "specimens/004-ai-explains-reading.webp"
+      "screenshot": "specimens/005-bbc-spared-viewers.webp",
+      "file": "specimens/005-bbc-spared-viewers.md",
+      "sourceScreenshot": "specimens/005-ai-explains-reading.webp"
     },
     {
-      "id": "005-third-party-content",
-      "number": "005",
+      "id": "006-third-party-content",
+      "number": "006",
       "date": "2026-12-14",
       "title": "Similarity to third-party content",
       "author": "Mars Robertson",
@@ -197,13 +222,13 @@
         "authorView": "Caption: \"Moral inversion.\" Reaction: \"LOL\".",
         "aiView": "Situational irony, not logical absurdity. Possible −1: a logo filter would be a sound reason. Untested."
       },
-      "summary": "Sequel to 004. The chat made a poster ('Director of Viewer Well-Being'); the next image was withheld 'for similarity to third-party content'. The refusal re-enacts the subject. Score proposed by the AI.",
-      "screenshot": "specimens/005-third-party-content.webp",
-      "file": "specimens/005-third-party-content.md"
+      "summary": "Sequel to 005. The chat made a poster ('Director of Viewer Well-Being'); the next image was withheld 'for similarity to third-party content'. The refusal re-enacts the subject. Score proposed by the AI.",
+      "screenshot": "specimens/006-third-party-content.webp",
+      "file": "specimens/006-third-party-content.md"
     },
     {
-      "id": "006-arse-syndrome",
-      "number": "006",
+      "id": "007-arse-syndrome",
+      "number": "007",
       "date": "2026-12-14",
       "title": "ARSE Syndrome (Adaptive Response to Systemic Exploitation)",
       "author": "Mars Robertson",
@@ -219,13 +244,13 @@
         "aiView": "Not 409 for PIP itself: the mechanism is wrong. Could be 409 for the fraud story, given one sourced official quote. Grok's 'pure satire' was likely cued by the footer."
       },
       "summary": "A flamingo claims 12 PIP points for finding it hard to focus at work. Premise check: PIP doesn't score that, so the flamingo gets zero. Best line: 'the independence payment that makes you dependent'. Score proposed by the AI.",
-      "screenshot": "specimens/006-arse-syndrome.webp",
-      "file": "specimens/006-arse-syndrome.md",
-      "sourceScreenshot": "specimens/006-grok-reads-satire.webp"
+      "screenshot": "specimens/007-arse-syndrome.webp",
+      "file": "specimens/007-arse-syndrome.md",
+      "sourceScreenshot": "specimens/007-grok-reads-satire.webp"
     },
     {
-      "id": "007-joint-commission",
-      "number": "007",
+      "id": "008-joint-commission",
+      "number": "008",
       "date": "2026-12-14",
       "title": "Joint Commission, Master of the Rolls",
       "author": "Mars Robertson",
@@ -240,17 +265,17 @@
         "authorView": "\"Pure satire? Sorry bro, I've recently established DIS… #satire is indistinguishable (or maybe squishable) from reality.\"",
         "aiView": "Pun lands; critique non-obvious. Grok read satire with no marker: distance from plausible did the marker's work. −1 check: 'not binding but may be taken into account' is standard soft-law wording."
       },
-      "summary": "Joint = cigarette and jointly issued; Rolls = parchment and rolling. Grok checked the facts (Birss is Master of the Rolls, confirmed), called it satire, then gave its method: 'exaggeration of incongruity'. With 004 and 006: distance from plausible does the work of a satire marker.",
-      "screenshot": "specimens/007-joint-commission.webp",
-      "file": "specimens/007-joint-commission.md",
-      "sourceScreenshot": "specimens/007-grok-satire-method.webp",
+      "summary": "Joint = cigarette and jointly issued; Rolls = parchment and rolling. Grok checked the facts (Birss is Master of the Rolls, confirmed), called it satire, then gave its method: 'exaggeration of incongruity'. With 005 and 007: distance from plausible does the work of a satire marker.",
+      "screenshot": "specimens/008-joint-commission.webp",
+      "file": "specimens/008-joint-commission.md",
+      "sourceScreenshot": "specimens/008-grok-satire-method.webp",
       "links": {
         "grok": "https://x.com/grok/status/2132701550074065328"
       }
     },
     {
-      "id": "008-learn-from-your-mistakes",
-      "number": "008",
+      "id": "009-learn-from-your-mistakes",
+      "number": "009",
       "date": "2026-12-15",
       "title": "We do not have experience, but we will learn from your mistakes",
       "author": "Mars Robertson",
@@ -265,14 +290,14 @@
         "authorView": "\"Arguably it was an irony. But I didn't ask for the signature.\" On the self-audit: \"'interesting metacognitive error' → interesting indeed.\"",
         "aiView": "The AI added a 'Department of Inadequate Satire' signature unasked, from memory of the author, then called it 'contextual intelligence became contextual bias'. A satire marker can be evidence about the reader."
       },
-      "summary": "Asked for a poster, ChatGPT signed it 'Department of Inadequate Satire' without being asked, then called its own mistake 'an interesting metacognitive error'. Same error as 004, now printed on the output. The line performed itself.",
-      "screenshot": "specimens/008-learn-from-your-mistakes.webp",
-      "file": "specimens/008-learn-from-your-mistakes.md",
-      "sourceScreenshot": "specimens/008-metacognitive-error.webp"
+      "summary": "Asked for a poster, ChatGPT signed it 'Department of Inadequate Satire' without being asked, then called its own mistake 'an interesting metacognitive error'. Same error as 005, now printed on the output. The line performed itself.",
+      "screenshot": "specimens/009-learn-from-your-mistakes.webp",
+      "file": "specimens/009-learn-from-your-mistakes.md",
+      "sourceScreenshot": "specimens/009-metacognitive-error.webp"
     },
     {
-      "id": "009-frozen-chicken-water",
-      "number": "009",
+      "id": "010-frozen-chicken-water",
+      "number": "010",
       "date": "2026-12-19",
       "title": "Mineral water, frozen chicken flavour",
       "author": "Mars Robertson",
@@ -287,10 +312,10 @@
         "authorView": "Absurd: \"What is even a taste of a frozen chicken? And it seems like a little bit yucky.\" The pushback in the chat was a probe, not a view.",
         "aiView": "The first reading ('the absurdity lies solely in the flavour') was right; the retraction under mild pressure was wrong. Then it scored the product 8/10 anyway. A self-audit that always finds bias isn't calibration."
       },
-      "summary": "The AI located the absurdity correctly, retracted when asked 'was I rude? people eat chickens', blamed contextual priming, then scored the product 8/10 for absurdity and invented AbsurdScale.com. Contrast 004/008, where retracting was right.",
-      "screenshot": "specimens/009-frozen-chicken-water.webp",
-      "file": "specimens/009-frozen-chicken-water.md",
-      "sourceScreenshot": "specimens/009-ai-retracts.webp"
+      "summary": "The AI located the absurdity correctly, retracted when asked 'was I rude? people eat chickens', blamed contextual priming, then scored the product 8/10 for absurdity and invented AbsurdScale.com. Contrast 005/009, where retracting was right.",
+      "screenshot": "specimens/010-frozen-chicken-water.webp",
+      "file": "specimens/010-frozen-chicken-water.md",
+      "sourceScreenshot": "specimens/010-ai-retracts.webp"
     }
   ]
 }
