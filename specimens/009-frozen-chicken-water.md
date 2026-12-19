@@ -82,6 +82,16 @@ of your mouth. The first answer, "the absurdity lies solely in the flavour",
 was right. If anything it was too generous: the absurdity lies in one word
 of the flavour.
 
+## The author's view
+
+The pushback in the chat ("people eat chickens") was a probe. The author's
+actual view, afterwards: *"I think that the frozen chicken with mineral water
+is absurd. It's absurd because what is even a taste of a frozen chicken? And
+it seems like a little bit yucky."*
+
+So the author, the AI's first answer and this record agree. The AI's second
+answer is the odd one out.
+
 ## The AI response, audited
 
 1. **First reply: right.** It treated the request seriously, designed a
