@@ -279,7 +279,7 @@
       "quote": "Woda mineralna o smaku mrożonego kurczaka (mineral water, frozen chicken flavour)",
       "score": 3,
       "rung": "Questionable",
-      "reason": "\"Frozen\" is a storage state, not a flavour; frozen chicken tastes of raw chicken, which nobody wants in a drink.",
+      "reason": "Freezing adds flavour only as defects (freezer burn, rancid fat, freezer smell), on top of raw chicken. Nobody wants that in a drink.",
       "notHigherBecause": "Savoury drinks exist (broth, novelty sodas), so chicken in a bottle isn't plainly senseless. Only \"frozen\" is.",
       "satire": {
         "target": "None: a deadpan request used as a test of the reader.",

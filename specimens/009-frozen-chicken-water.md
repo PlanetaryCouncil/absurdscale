@@ -66,7 +66,7 @@ product it had just apologised for judging:
 
 ```
 Score: 3/10 — Questionable
-Reason: "Frozen" is a storage state, not a flavour; frozen chicken tastes of raw chicken, which nobody wants in a drink.
+Reason: Freezing adds flavour only as defects (freezer burn, rancid fat, freezer smell), on top of raw chicken. Nobody wants that in a drink.
 Why not 4: Savoury drinks exist (broth, novelty sodas), so chicken in a bottle isn't plainly senseless. Only "frozen" is.
 ```
 
@@ -76,9 +76,17 @@ The score is the AI's proposal. The author decides.
 familiar doesn't make the combination sensible. Familiar parts are how most
 absurdity is built: a judge and a joint (007), an independence payment and
 dependence (006). The test is whether the combination holds, not whether the
-parts exist. Here *chicken* holds (people drink broth). *Frozen* doesn't:
-it means raw, uncooked meat, the flavour food-safety rules exist to keep out
-of your mouth. The first answer, "the absurdity lies solely in the flavour",
+parts exist. Here *chicken* holds (people drink broth). *Frozen* doesn't.
+It means raw, uncooked meat, plus whatever freezing adds, and what freezing
+adds is defects: freezer burn (the surface dries out: cardboard), slow fat
+oxidation (stale, slightly rancid, "warmed-over" notes) and odours picked up
+from the rest of the freezer. Cold also mutes taste. So "frozen chicken
+flavour" exists, and it's a list of faults. *(General food science, not
+re-checked for this record.)*
+
+The author's marketing answer: **extra frozenness, for the chicken
+connoisseurs.** Like "aged" for beef, it turns the defect into the selling
+point. The first answer, "the absurdity lies solely in the flavour",
 was right. If anything it was too generous: the absurdity lies in one word
 of the flavour.
 
