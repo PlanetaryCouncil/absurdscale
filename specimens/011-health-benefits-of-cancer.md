@@ -69,6 +69,21 @@ Satire" and the subtitle says "deadpan". This fits the pattern from
 [007](007-arse-syndrome.md): a marker in the piece, read at once. Not 409:
 the industry says it softly, never this plainly.
 
+## The label nobody sees
+
+The author, after the record pointed out the header: *"Oh no, I forgot that
+the header says satire already. I didn't even realize it because it looks so
+realistic."*
+
+So the marker was there, and the author didn't see it. The design is
+convincing enough (crest, serif department name, tidy icon grid) that a
+person reads the *genre* (official public-information sheet) and skims past
+the words. Grok reads every word, so for Grok the label is loud. For a
+person scrolling, it's close to invisible. **The same marker can be loud
+for a machine and silent for a human.** That's a gap in the finding from
+[007](007-arse-syndrome.md): a marker only works if the reader actually
+reads it.
+
 ## The AI response, audited
 
 1. **Grok read the satire, and the marker was right there.** It doesn't
