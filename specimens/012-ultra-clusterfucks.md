@@ -17,7 +17,7 @@ Grok's reply: https://x.com/grok/status/2134465124110925930
   their own net.
 - **Panel 2, Green Party:** *"Zionism is racism" motion: coalition
   fractures.* Ballot papers fly; a green wall splits down the middle.
-- **Panel 3:** the author walks off the pitch, guitar on his back, towards a
+- **Panel 3:** a figure walks off the pitch, guitar on their back, towards a
   studio with a sleeping cat and a screen reading "Marsita the Ultra".
   **BACK TO MY OWN BUSINESS.**
 - **Footer:** POLITICAL SATIRE.
