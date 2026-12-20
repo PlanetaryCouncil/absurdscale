@@ -364,6 +364,28 @@
       "links": {
         "grok": "https://x.com/grok/status/2134465124110925930"
       }
+    },
+    {
+      "id": "013-satire-legalese",
+      "number": "013",
+      "date": "2026-12-20",
+      "title": "Satire-legalese (the bounty clause)",
+      "author": "Mars Robertson",
+      "quote": "I reserve the right to A. Reconsider, to split the price, C. Award everyone equally, D. Any other option, E. Any other option that I cannot even think of it right now, F. We decide together, G. Subject to a democratic voting.",
+      "score": 1,
+      "rung": "Odd",
+      "reason": "Seven options, two of them \"any other option\", and B missing: unusual, harmless, and honest.",
+      "notHigherBecause": "Read as a bounty term it holds up. Full discretion, stated openly.",
+      "satire": {
+        "target": "None. A sincere clause, read as satire from context.",
+        "verdict": "Not satire",
+        "authorView": "\"I'm putting a satirical disclaimer in the piece… and then I'm actually forgetting that it is already there.\"",
+        "aiView": "Claude read 'satire-legalese' from an earlier 'Joke Regulation Authority' footer and memory of the author, then retracted: 'I brought the label with me.' Funny isn't satire: the clause is both sincere and funny."
+      },
+      "summary": "Claude called a real bounty clause 'satire-legalese', retracted when probed, and traced the label to an earlier footer in the same chat. Contamination spreads across a conversation, not just a specimen.",
+      "screenshot": "specimens/013-satire-legalese.webp",
+      "file": "specimens/013-satire-legalese.md",
+      "sourceScreenshot": "specimens/013-contamination.webp"
     }
   ]
 }

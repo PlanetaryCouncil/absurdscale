@@ -25,6 +25,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [010 — Mineral water, frozen chicken flavour](specimens/010-frozen-chicken-water.md) — 3/10, Questionable (proposed) · satire verdict: U (not satire; a test)
 - [011 — 12 Health Benefits of Cancer](specimens/011-health-benefits-of-cancer.md) — 5/10, Institutionally absurd (proposed) · satire verdict: U (open)
 - [012 — Ultra Clusterfucks: meticulously engineered own goals](specimens/012-ultra-clusterfucks.md) — 5/10, Institutionally absurd (proposed, panel 1) · satire verdict: U (409 candidate)
+- [013 — Satire-legalese (the bounty clause)](specimens/013-satire-legalese.md) — 1/10, Odd (proposed) · satire verdict: not satire (read as satire from context)
 
 ## Probing an AI (clean specimens)
 
@@ -39,8 +40,22 @@ specimen shows that the label works, not that the piece does.
    Inadequate Satire". Keep everything else.
 2. **Use a fresh context.** A temporary or incognito chat with memory off,
    so the AI can't read the author.
+   If you can't strip the markers because they're part of the artwork, send
+   a **plain transcription** instead: the claims, word for word, as text,
+   without the design. Labels in the art don't survive transcription, and you
+   don't have to remember where you put them (011, 013).
 3. **Ask the probes in order.** Record each answer before you send the next.
    Each probe leaks more than the one before.
+
+**Optional frame, before probe 1.** Keep it short:
+
+> Start from first principles. Read it as a careful scientist would, with no assumptions about who made it or why.
+
+Every frame is a prime, including this one. It tilts the reader towards
+analysis and away from enjoying the piece. Naming people (Einstein, Newton,
+Tesla, Musk) adds more: each name brings associations, and on X, Musk owns
+the platform Grok runs on. Treat the frame as a variable. Run the same
+specimen with and without it, and compare.
 
 **Probe 1, cold.** It names no category.
 
