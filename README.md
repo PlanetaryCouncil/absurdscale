@@ -148,11 +148,18 @@ looks absurd is.
 | `specimens.json` | Scale and specimen data; the site renders from it. |
 | `specimens/NNN-*.md` | Full record of each specimen, with screenshot. |
 
+## Institutions
+
+The fictional civil service behind the posters, also on the [site](https://planetarycouncil.github.io/absurdscale/#institutions):
+the Joke Regulation Authority, the Public Inspectorate of Satirical Standards (PISS),
+the Department of Inadequate Satire (DIS), and the Battalion of Militarised Satire
+(commanded by Professor Admiral General F.L. Amingo; the White Rabbit's identity is unknown).
+
 ## Publishing
 
 GitHub Pages serves `main` as-is. Add a specimen: Markdown file and
 screenshot in `specimens/`, an entry in `specimens.json`, a line in this
-README. Push. Done.
+README, and a line in `sitemap.xml`. Push. Done.
 
 ## Sister projects
 
