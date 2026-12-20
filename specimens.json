@@ -340,6 +340,30 @@
       "links": {
         "grok": "https://x.com/grok/status/2134300992984236274"
       }
+    },
+    {
+      "id": "012-ultra-clusterfucks",
+      "number": "012",
+      "date": "2026-12-20",
+      "title": "Ultra Clusterfucks: meticulously engineered own goals",
+      "author": "Mars Robertson",
+      "quote": "\"how to ruin a political movement\" 101 @grok",
+      "score": 5,
+      "rung": "Institutionally absurd",
+      "reason": "A new party's two founders publicly disowned its membership launch and told supporters to cancel their direct debits.",
+      "notHigherBecause": "Irony can still add something. The pun on \"own goals\" does work the reporting doesn't.",
+      "satire": {
+        "target": "Self-inflicted damage on the UK left: Your Party's disputed membership launch (2025), the Greens' 'Zionism is racism' motion (2026). Rated on panel 1 only.",
+        "verdict": "U",
+        "authorView": "Panel 3: \"Back to my own business.\"",
+        "aiView": "409 candidate for panel 1: the poster barely exaggerates real events. Panel 2 is a political judgement in satire's clothes. Grok's 'sharp satire' follows the footer label, not its own 'exaggeration' method."
+      },
+      "summary": "Both panels are real events, checked. Grok called it 'sharp satire' but described only facts; by its own definition (specimen 008), that's commentary. The one thing reality hadn't done: the satirist leaving the pitch.",
+      "screenshot": "specimens/012-ultra-clusterfucks.webp",
+      "file": "specimens/012-ultra-clusterfucks.md",
+      "links": {
+        "grok": "https://x.com/grok/status/2134465124110925930"
+      }
     }
   ]
 }

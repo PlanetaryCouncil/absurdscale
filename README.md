@@ -24,6 +24,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [009 — We do not have experience, but we will learn from your mistakes](specimens/009-learn-from-your-mistakes.md) — 2/10, Peculiar (proposed) · satire verdict: U (open)
 - [010 — Mineral water, frozen chicken flavour](specimens/010-frozen-chicken-water.md) — 3/10, Questionable (proposed) · satire verdict: U (not satire; a test)
 - [011 — 12 Health Benefits of Cancer](specimens/011-health-benefits-of-cancer.md) — 5/10, Institutionally absurd (proposed) · satire verdict: U (open)
+- [012 — Ultra Clusterfucks: meticulously engineered own goals](specimens/012-ultra-clusterfucks.md) — 5/10, Institutionally absurd (proposed, panel 1) · satire verdict: U (409 candidate)
 
 ## The scale (draft)
 
