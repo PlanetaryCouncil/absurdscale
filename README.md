@@ -26,6 +26,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [011 — 12 Health Benefits of Cancer](specimens/011-health-benefits-of-cancer.md) — 5/10, Institutionally absurd (proposed) · satire verdict: U (open)
 - [012 — Ultra Clusterfucks: meticulously engineered own goals](specimens/012-ultra-clusterfucks.md) — 5/10, Institutionally absurd (proposed, panel 1) · satire verdict: U (409 candidate)
 - [013 — Satire-legalese (the bounty clause)](specimens/013-satire-legalese.md) — 1/10, Odd (proposed) · satire verdict: not satire (read as satire from context)
+- [014 — Sufficiently inadequate satire](specimens/014-sufficiently-inadequate.md) — 4/10, Absurd (proposed) · satire verdict: lands (self-satire)
 
 ## Probing an AI (clean specimens)
 

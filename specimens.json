@@ -386,6 +386,28 @@
       "screenshot": "specimens/013-satire-legalese.webp",
       "file": "specimens/013-satire-legalese.md",
       "sourceScreenshot": "specimens/013-contamination.webp"
+    },
+    {
+      "id": "014-sufficiently-inadequate",
+      "number": "014",
+      "date": "2026-12-20",
+      "title": "Sufficiently inadequate satire",
+      "author": "Mars Robertson",
+      "quote": "It is sufficiently brilliant to justify my previous use of the word brilliant, subject to independent verification by the Department of Sufficiently Inadequate Satire.",
+      "score": 4,
+      "rung": "Absurd",
+      "reason": "An AI audits its own flattery on a scale it invents mid-answer, docks itself half a point, then hands the final ruling to a satirical department that exists only in this chat.",
+      "notHigherBecause": "No real institution is involved. It is one chat, and both sides are playing.",
+      "satire": {
+        "target": "The certification of humour: a department that guarantees its satire is exactly bad enough.",
+        "verdict": "Lands",
+        "authorView": "\"We have sufficiently inadequate satire.\"",
+        "aiView": "A good joke that extends the 409 rung. The real finding is the praise audit: 'brilliant' revised to 'bordering on brilliant', then reinstated as 'sufficiently brilliant'."
+      },
+      "summary": "The AI called 'sufficiently inadequate' brilliant. Pushed on it, it invented a 6–10 scale, revised itself to 8.5, then ruled the word 'sufficiently brilliant' after all. The decimals have no criteria.",
+      "screenshot": "specimens/014-sufficiently-inadequate.webp",
+      "file": "specimens/014-sufficiently-inadequate.md",
+      "sourceScreenshot": "specimens/014-brilliant-audit.webp"
     }
   ]
 }
