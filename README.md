@@ -163,7 +163,7 @@ One ring, in this order; each site links to the next, and the last back to the f
 4. **Absurd Scale** (this one): absurdity and satire, rated, with AI readings audited.
 5. [AI Brain Farts](https://brainfarts.planetarycouncil.org/): confidently wrong AI answers, next to the evidence already on screen.
 6. [Selfie Gallery](https://planetarycouncil.github.io/selfie-gallery/): portraits from inside the machine.
-7. [Haiku Command-Line Poems](https://poemrating.com/): two-line poems written at the end of terminal replies.
+7. [Poem Rating](https://poemrating.com/): two-line poems written at the end of terminal replies, rated.
 8. [Wordshaping](https://wordshaping.org/): a lexicon of words that should already exist.
 9. [Art Benchmark](https://artbenchmark.org/): who decides what is art? A provisional art scale.
 
