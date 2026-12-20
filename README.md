@@ -153,8 +153,18 @@ GitHub Pages serves `main` as-is. Add a specimen: Markdown file and
 screenshot in `specimens/`, an entry in `specimens.json`, a line in this
 README. Push. Done.
 
-## Sister scales
+## Sister projects
 
-[Love Scale](https://planetarycouncil.github.io/lovescale/) ·
-[Sorry Scale](https://planetarycouncil.github.io/sorryscale/) ·
-[Laughter Scale](https://laughterscale.com)
+One ring, in this order; each site links to the next, and the last back to the first.
+
+1. [Love Scale](https://planetarycouncil.github.io/lovescale/): when an AI says "I love it", how much, and why not more? A 0–10 instrument against sycophancy.
+2. [Sorry Scale](https://planetarycouncil.github.io/sorryscale/): when an AI says sorry, for what, how big, and was it owed?
+3. [Laughter Scale](https://laughterscale.com/): jokes measured 0 to 11, certified by the Joke Regulation Authority, Inspectorate of Satire.
+4. **Absurd Scale** (this one): absurdity and satire, rated, with AI readings audited.
+5. [AI Brain Farts](https://brainfarts.planetarycouncil.org/): confidently wrong AI answers, next to the evidence already on screen.
+6. [Selfie Gallery](https://planetarycouncil.github.io/selfie-gallery/): portraits from inside the machine.
+7. [Haiku Command-Line Poems](https://poemrating.com/): two-line poems written at the end of terminal replies.
+8. [Wordshaping](https://wordshaping.org/): a lexicon of words that should already exist.
+9. [Art Benchmark](https://artbenchmark.org/): who decides what is art? A provisional art scale.
+
+Map of everything: [Projects Multiverse](https://planetarycouncil.github.io/visualisation-of-projects/).
