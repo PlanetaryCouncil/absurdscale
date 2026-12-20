@@ -1,6 +1,6 @@
 # 014 — Sufficiently inadequate satire
 
-**Date:** 2026-12-20 · **Author:** Mars Robertson · **Form:** a coined name, then a probe on the AI's praise · **Reader:** an AI chat app (the same interface as [009](009-learn-from-your-mistakes.md), which the author confirmed was ChatGPT; not confirmed for this one)
+**Date:** 2026-12-20 · **Author:** Mars Robertson · **Form:** a coined name, then a probe on the AI's praise · **Also on:** [Love Scale](https://planetarycouncil.github.io/lovescale/specimens/2026-12-20-brilliant-sufficiently.html), as an adjacent word (*brilliant*, audited, not scored) · **Reader:** an AI chat app (the same interface as [009](009-learn-from-your-mistakes.md), which the author confirmed was ChatGPT; not confirmed for this one)
 
 The author was renaming the department behind their posters (the logo in the
 chat is cropped: "Department of Public Inf… and Inade…"):

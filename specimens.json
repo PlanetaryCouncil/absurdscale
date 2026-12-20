@@ -407,7 +407,12 @@
       "summary": "The AI called 'sufficiently inadequate' brilliant. Pushed on it, it invented a 6–10 scale, revised itself to 8.5, then ruled the word 'sufficiently brilliant' after all. The decimals have no criteria.",
       "screenshot": "specimens/014-sufficiently-inadequate.webp",
       "file": "specimens/014-sufficiently-inadequate.md",
-      "sourceScreenshot": "specimens/014-brilliant-audit.webp"
+      "sourceScreenshot": "specimens/014-brilliant-audit.webp",
+      "crossPost": {
+        "label": "Also on the Love Scale",
+        "title": "Brilliant: sufficiently (adjacent word, not scored)",
+        "url": "https://planetarycouncil.github.io/lovescale/specimens/2026-12-20-brilliant-sufficiently.html"
+      }
     }
   ]
 }
