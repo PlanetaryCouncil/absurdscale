@@ -27,6 +27,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [012 — Ultra Clusterfucks: meticulously engineered own goals](specimens/012-ultra-clusterfucks.md) — 5/10, Institutionally absurd (proposed, panel 1) · satire verdict: U (409 candidate)
 - [013 — Satire-legalese (the bounty clause)](specimens/013-satire-legalese.md) — 1/10, Odd (proposed) · satire verdict: not satire (read as satire from context)
 - [014 — Sufficiently inadequate satire](specimens/014-sufficiently-inadequate.md) — 4/10, Absurd (proposed) · satire verdict: lands (self-satire) · also on [Love Scale](https://planetarycouncil.github.io/lovescale/specimens/2026-12-20-brilliant-sufficiently.html) as an adjacent word, *brilliant*
+- [015 — PLUCK: distorted, so distorted it has no letter](specimens/015-pluck.md) — 4/10, Absurd (proposed) · not satire · also on [Sorry Scale](https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html), 008
 
 ## Probing an AI (clean specimens)
 

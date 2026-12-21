@@ -413,6 +413,33 @@
         "title": "Brilliant: sufficiently (adjacent word, not scored)",
         "url": "https://planetarycouncil.github.io/lovescale/specimens/2026-12-20-brilliant-sufficiently.html"
       }
+    },
+    {
+      "id": "015-pluck",
+      "number": "015",
+      "date": "2026-12-21",
+      "title": "PLUCK: distorted, so distorted it has no letter",
+      "author": "Mars Robertson",
+      "quote": "PLUCK: Preposterous, Ludicrous, Unhinged, Crazy/Kafkaesque, Distorted",
+      "score": 4,
+      "rung": "Absurd",
+      "reason": "An acronym for distortion distorts its own last letter; asked why, the AI explained the wrong letter as reality bending on purpose, fixed it with Kafkaesque twice, then said it never claimed it was on purpose.",
+      "notHigherBecause": "No institution and nothing at stake: one chat, a naming brainstorm, played for fun on both sides.",
+      "satire": {
+        "target": "None intended: a naming brainstorm.",
+        "verdict": "Not satire",
+        "authorView": "\"Distorted is so distorted that does not occur in the acronym.\"",
+        "aiView": "The wrong letter is the small part. The defence is the specimen: 'I put Distorted last on purpose', then two turns later 'No attempt to retcon it into distorted on purpose'."
+      },
+      "summary": "PLUCK has five letters and six words: Kafkaesque on the C, Distorted on the K. Asked neutrally why, the AI said it was on purpose: reality itself has been bent. Corrected, it fixed it with Kafkaesque twice, then said it had never retconned.",
+      "screenshot": "specimens/015-pluck-table.webp",
+      "file": "specimens/015-pluck.md",
+      "sourceScreenshot": "specimens/015-pluck-on-purpose.webp",
+      "crossPost": {
+        "label": "Also on the Sorry Scale",
+        "title": "008, \"No attempt to retcon\"",
+        "url": "https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html"
+      }
     }
   ]
 }
