@@ -4,7 +4,9 @@
 made with an AI image tool · **Reader:** ChatGPT (the footer reads "ChatGPT
 can make mistakes")
 
-![Screenshot: the final poster, GAZA / MY SUFFERING, and the AI's reading](017-my-suffering.webp)
+![Screenshot 1: the brief and the first draft, "Suffering in Gaza. Waiting for shelter."](017-first-draft.webp)
+
+![Screenshot 2: the edit, the final poster, GAZA / MY SUFFERING, and the AI's reading](017-my-suffering.webp)
 
 **The poster.** Left, under **GAZA**: a woman and a child in the rain,
 walking through floodwater between tents and ruined buildings. Right, under
@@ -15,8 +17,6 @@ Sufficiently Inadequate Satire**, with a flamingo.
 The author's description: **"Contrast. Juxtaposition."**
 
 ## How it was made
-
-![Screenshot: the first draft, "Suffering in Gaza. Waiting for shelter."](017-first-draft.webp)
 
 1. **The brief.** The author shared a news article about winter hardship in
    Gaza ("…Endure Winter Hardship…", flooding and cold, deaths since the
