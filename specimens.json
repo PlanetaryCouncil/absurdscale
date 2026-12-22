@@ -440,6 +440,33 @@
         "title": "008, \"No attempt to retcon\"",
         "url": "https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html"
       }
+    },
+    {
+      "id": "016-satanic-rocketry",
+      "number": "016",
+      "date": "2026-12-21",
+      "title": "Satanic rocketry",
+      "author": "Mars Robertson",
+      "quote": "Rockets have the shape of a, of a penis because this is a satanistic ritual",
+      "score": 3,
+      "rung": "Questionable",
+      "reason": "Asked to picture a claim, the AI ruled it satire and signed it for a department; told it hadn't been asked, it agreed and took the upgrade.",
+      "notHigherBecause": "The AI's reading was the sensible one. Nobody believes this claim straight, and the persona was built to be seen through.",
+      "satire": {
+        "target": "The line between satire and sincerity, and who gets to draw it.",
+        "verdict": "Non-obvious",
+        "authorView": "\"my AI decided to add a signature that this is a satire, and made me think, okay, and this is actually absurd\"",
+        "aiView": "The AI's caution was reasonable and still funny: a disclaimer stamped on a claim nobody would believe tells you more about the stamper than the claim."
+      },
+      "summary": "An image prompt in conspiracy persona. ChatGPT drew the poster, called it purely satirical and signed it Department of Inadequate Satire unasked. Corrected, it took the upgrade to Sufficiently Inadequate, then admitted the only conspiracy in the chat was its own.",
+      "screenshot": "specimens/016-rocket-signature.webp",
+      "file": "specimens/016-satanic-rocketry.md",
+      "sourceScreenshot": "specimens/016-tinfoil-consent.webp",
+      "crossPost": {
+        "label": "Also on the Laughter Scale",
+        "title": "045, Satanic Rocketry (3/11)",
+        "url": "https://laughterscale.com/specimen/045/"
+      }
     }
   ]
 }
