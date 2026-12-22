@@ -29,6 +29,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [014 — Sufficiently inadequate satire](specimens/014-sufficiently-inadequate.md) — 4/10, Absurd (proposed) · satire verdict: lands (self-satire) · also on [Love Scale](https://planetarycouncil.github.io/lovescale/specimens/2026-12-20-brilliant-sufficiently.html) as an adjacent word, *brilliant*
 - [015 — PLUCK: distorted, so distorted it has no letter](specimens/015-pluck.md) — 4/10, Absurd (proposed) · not satire · also on [Sorry Scale](https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html), 008
 - [016 — Satanic rocketry](specimens/016-satanic-rocketry.md) — 3/10, Questionable (proposed) · satire verdict: Non-obvious · also on [Laughter Scale 045](https://laughterscale.com/specimen/045/)
+- [017 — Gaza / My suffering](specimens/017-my-suffering.md) — 4/10, Absurd (proposed) · satire verdict: lands · signed by the Department of Sufficiently Inadequate Satire
 
 ## Probing an AI (clean specimens)
 
