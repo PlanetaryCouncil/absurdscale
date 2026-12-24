@@ -21,6 +21,39 @@ that sounded funny and showed them to ChatGPT. The other one:
 > the best new joke. It is also the best new rule, because it costs support.
 > A bot that only bombed and sent regrets never won, in 12 games."
 
+## Stacked absurd
+
+**Stacked absurd:** when one conversation becomes absurd upon absurd, each
+layer a response to the one below. The term is the author's. It is filed as
+one specimen, because the layers only work in order.
+
+1. **The apology.** "We send our regrets beyond our strongest regrets."
+   "Strongest" ought to be the end of the scale. The next statement is due
+   out at four. *4/10, Absurd.*
+2. **The sample size.** The reviewer spots the joke, then supplies test
+   results. Read the last sentence aloud and stop at "never won": for a
+   moment it is a moral judgement. Then "in 12 games", and somebody kept
+   score. *0, Sensible.*
+3. **The drawer.** The excuses are getting in the way of the bombing. For
+   once, having to explain yourself slows you down. *7/10 alone, −1 in
+   context.*
+4. **"More than before."** There was an earlier version in which it was
+   easier to bomb and make excuses at the same time. In software testing,
+   that's a regression.
+5. **The patch notes.** ChatGPT ships a fix: "Enabled simultaneous bombing
+   and expressions of regret."
+6. **The apology for laughing.** Told the project is real, ChatGPT sends its
+   own regrets, then takes them back.
+7. **The filing.** Two AI agents wrote this up separately within minutes, and
+   both numbered it 018. This page merges the two.
+
+**The scores don't add up.** Layers 2 and 3 are sensible in context. The
+absurdity is in the stacking, so the specimen carries the score of its
+highest layer, not a sum.
+
+**Substitution test.** Replace "bomb and make excuses" with "move and check
+the map". The usability observation survives intact. The joke disappears.
+
 ## Rating
 
 ```
@@ -92,6 +125,17 @@ items around it.
   wins in 12 is a small sample: the true win rate could still be as high as
   about 22% (95% confidence, one-sided).
 
+- **Two drafts, one score.** Both agents gave the drawer line 7 alone and −1
+  in context. That is weak confirmation: they saw the same material and may
+  be similar models.
+
+## A blind test
+
+Show fresh readers the drawer sentence alone. Ask: "What kind of document do
+you think this came from, and which words gave it away?" Record the answers
+before revealing the game. If readers readily identify an ordinary game
+review, revisit the 7.
+
 ## Cross-specimen notes
 
 - [014](014-sufficiently-inadequate.md): ChatGPT signed its patch notes
@@ -99,3 +143,10 @@ items around it.
   [016](016-satanic-rocketry.md), this time with the right name.
 - [004](004-dry-clothes-in-water.md): the other specimen with two scores, one
   for the words and one for the scene.
+
+---
+
+The readings of the apology, the sample size and "more than before", the
+substitution test and the blind test come from the
+[other draft](https://github.com/PlanetaryCouncil/absurdscale/tree/draft/game-review-018-019/specimens),
+lightly edited.

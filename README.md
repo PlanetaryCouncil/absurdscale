@@ -30,7 +30,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [015 — PLUCK: distorted, so distorted it has no letter](specimens/015-pluck.md) — 4/10, Absurd (proposed) · not satire · also on [Sorry Scale](https://planetarycouncil.github.io/sorryscale/specimens/008-pluck.html), 008
 - [016 — Satanic rocketry](specimens/016-satanic-rocketry.md) — 3/10, Questionable (proposed) · satire verdict: Non-obvious · also on [Laughter Scale 045](https://laughterscale.com/specimen/045/)
 - [017 — Gaza / My suffering](specimens/017-my-suffering.md) — 4/10, Absurd (proposed) · satire verdict: lands · signed by the Department of Sufficiently Inadequate Satire
-- [018 — Bomb and make excuses at the same time](specimens/018-bomb-and-excuse.md) — 7/10, Poe territory (in context: −1, Not absurd) (proposed) · satire verdict: lands · also on [Laughter Scale 048](https://laughterscale.com/specimen/048/)
+- [018 — Bomb and make excuses at the same time](specimens/018-bomb-and-excuse.md) — 7/10, Poe territory (in context: −1, Not absurd) (proposed) · stacked absurd · satire verdict: lands · also on [Laughter Scale 048](https://laughterscale.com/specimen/048/)
 
 ## Probing an AI (clean specimens)
 
@@ -127,6 +127,13 @@ Score: 4/10 — Absurd
 Reason: <one sentence>
 Why not 5: <what keeps it from the next level>
 ```
+
+### Stacked absurd
+
+When one conversation becomes absurd upon absurd, each layer a response to
+the one below. File it as **one specimen**, list the layers in order, and
+give it the score of its highest layer, not a sum. First case:
+[018](specimens/018-bomb-and-excuse.md).
 
 ### Satire specimens
 

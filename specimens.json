@@ -507,7 +507,7 @@
         "authorView": "\"it is a very serious satire. But I'm also doing a very serious analysis of absurdness satire.\"",
         "aiView": "As usability it is a bug; as satire it is a feature. Having to stop bombing to choose an excuse is the only moment the game makes the player pause."
       },
-      "summary": "An AI playtesting the author's satirical war game reports that the excuses drawer covers the map. In context that is a sound bug report (−1); out of context it is Poe territory. ChatGPT laughed, apologised for laughing, then agreed it was satire after all.",
+      "summary": "A stacked absurd: one conversation, absurd upon absurd. A satirical war game sends \"regrets beyond our strongest regrets\". An AI tester reports the win rate, then that the excuses drawer blocks the bombing, \"more than before\": a regression. ChatGPT writes the patch notes, apologises for laughing, then takes it back.",
       "screenshot": "specimens/018-bomb-and-excuse.webp",
       "file": "specimens/018-bomb-and-excuse.md",
       "sourceScreenshot": "specimens/018-very-serious-satire.webp",
