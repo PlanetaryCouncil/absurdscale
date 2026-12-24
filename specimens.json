@@ -489,6 +489,33 @@
       "screenshot": "specimens/017-first-draft.webp",
       "file": "specimens/017-my-suffering.md",
       "sourceScreenshot": "specimens/017-my-suffering.webp"
+    },
+    {
+      "id": "018-bomb-and-excuse",
+      "number": "018",
+      "date": "2026-12-24",
+      "title": "Bomb and make excuses at the same time",
+      "author": "Mars Robertson",
+      "quote": "it's hard to bomb and make excuses at the same time.",
+      "score": 7,
+      "rung": "Poe territory",
+      "reason": "A usability report on a satirical war game objects that the menu of excuses blocks the bombing. Lifted out of the game, the sentence can't be told from parody.",
+      "notHigherBecause": "Rung 8 needs the real thing to outdo the parody. This happened inside the parody.",
+      "satire": {
+        "target": "The routine of strike, excuse, regret, and the professional calm that treats all three as controls on one screen.",
+        "verdict": "Lands",
+        "authorView": "\"it is a very serious satire. But I'm also doing a very serious analysis of absurdness satire.\"",
+        "aiView": "As usability it is a bug; as satire it is a feature. Having to stop bombing to choose an excuse is the only moment the game makes the player pause."
+      },
+      "summary": "An AI playtesting the author's satirical war game reports that the excuses drawer covers the map. In context that is a sound bug report (−1); out of context it is Poe territory. ChatGPT laughed, apologised for laughing, then agreed it was satire after all.",
+      "screenshot": "specimens/018-bomb-and-excuse.webp",
+      "file": "specimens/018-bomb-and-excuse.md",
+      "sourceScreenshot": "specimens/018-very-serious-satire.webp",
+      "crossPost": {
+        "label": "Also on the Laughter Scale",
+        "title": "048, Bomb and Excuse (4/11)",
+        "url": "https://laughterscale.com/specimen/048/"
+      }
     }
   ]
 }
