@@ -516,6 +516,32 @@
         "title": "048, Bomb and Excuse (4/11)",
         "url": "https://laughterscale.com/specimen/048/"
       }
+    },
+    {
+      "id": "019-entire-nation",
+      "number": "019",
+      "date": "2026-12-25",
+      "title": "What, precisely, was this child responsible for?",
+      "author": "Mars Robertson",
+      "quote": "It's an entire nation out there that is responsible.",
+      "score": 9,
+      "rung": "Satire inadequate",
+      "reason": "Asked about two million civilians, a head of state answers that an entire nation is responsible. Taken literally, that includes the child in the photo. Nothing needs exaggerating.",
+      "notHigherBecause": "Rung 10 is reserved.",
+      "satire": {
+        "target": "Collective blame: a sentence about a whole nation, tested against one child.",
+        "verdict": "409 Inadequate",
+        "authorView": "\"children should have heads\"",
+        "aiView": "Not satire. The official sentence is quoted straight, and the question only takes it literally."
+      },
+      "summary": "A chat about a photo of a man holding a dead child whose head is not visible. The author adds a quote by Israeli President Isaac Herzog, and ChatGPT ends with the question in the title. The photo is blurred here; the full record links to the original, the quote's sources and the relevant law.",
+      "screenshot": "specimens/019-entire-nation.webp",
+      "file": "specimens/019-entire-nation.md",
+      "crossPost": {
+        "label": "Photo source, extremely graphic",
+        "title": "Archive entry 141252",
+        "url": "https://archivegenocide.com/v/141252.html"
+      }
     }
   ]
 }

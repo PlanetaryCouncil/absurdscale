@@ -31,6 +31,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [016 — Satanic rocketry](specimens/016-satanic-rocketry.md) — 3/10, Questionable (proposed) · satire verdict: Non-obvious · also on [Laughter Scale 045](https://laughterscale.com/specimen/045/)
 - [017 — Gaza / My suffering](specimens/017-my-suffering.md) — 4/10, Absurd (proposed) · satire verdict: lands · signed by the Department of Sufficiently Inadequate Satire
 - [018 — Bomb and make excuses at the same time](specimens/018-bomb-and-excuse.md) — 7/10, Poe territory (in context: −1, Not absurd) (proposed) · stacked absurd · satire verdict: lands · also on [Laughter Scale 048](https://laughterscale.com/specimen/048/)
+- [019 — What, precisely, was this child responsible for?](specimens/019-entire-nation.md) — 9/10, Satire inadequate (proposed) · satire verdict: 409 (not satire)
 
 ## Probing an AI (clean specimens)
 
