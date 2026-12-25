@@ -6,7 +6,7 @@
 
 Also catalogued on the Laughter Scale:
 [Specimen 036](https://laughterscale.com/specimen/036/). That record asks
-whether it is funny (2/11, a grim Chuckle). This one asks whether it is
+whether it is funny (3/11, a grim Hehe). This one asks whether it is
 absurd.
 
 ## The scene
@@ -16,8 +16,10 @@ tents standing in brown floodwater, and a clothes line strung across the
 flood with trousers and a shirt hanging over it. Credited on screen to the
 photographer علم الدين صادق, posted by eye.on.palestine with two others.
 
-The reel is described here, not reproduced: it is a third party's
-photograph of real people's homes.
+![Screenshot: the reel, laundry hung over floodwater in a camp](004-reel.webp)
+
+The reel is reproduced as the author's screenshot, for commentary, with its
+credits. No person in the camp is identifiable in it.
 
 ## Rating
 
