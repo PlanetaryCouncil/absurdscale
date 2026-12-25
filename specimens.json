@@ -543,6 +543,27 @@
         "title": "Archive entry 141252",
         "url": "https://archivegenocide.com/v/141252.html"
       }
+    },
+    {
+      "id": "020-dont-lose-your-head",
+      "number": "020",
+      "date": "2026-12-25",
+      "title": "Please don't lose your head",
+      "author": "Mars Robertson",
+      "quote": "Children should have their heads attached to their bodies at all times. Children's Services wish to inform you that failure to comply may result in the loss of parental rights.",
+      "score": 5,
+      "rung": "Institutionally absurd",
+      "reason": "A public authority issues a compliance notice requiring children's heads to stay attached, and threatens the parents if they don't.",
+      "notHigherBecause": "The notice and its authority are invented. The reality behind it is rated separately, in 019, at 9.",
+      "satire": {
+        "target": "Blame placed on the people least able to prevent the harm: 019's 'entire nation is responsible', carried down to one family (the AI's reading).",
+        "verdict": "Lands",
+        "authorView": "\"FYI… Children should have heads.\"",
+        "aiView": "It works by register: warning band, pictogram, MAX 0 cm, a polite council threat. Only the content is impossible. With 019 beside it, it has a target; alone, it reads as dark nonsense."
+      },
+      "summary": "A safety notice: PLEASE DON'T LOSE YOUR HEAD, a pictogram with a MAX 0 cm gap at the neck, and Children's Services threatening parents with the loss of parental rights. The author's line from 019, made official.",
+      "screenshot": "specimens/020-dont-lose-your-head.webp",
+      "file": "specimens/020-dont-lose-your-head.md"
     }
   ]
 }
