@@ -9,8 +9,10 @@ documentary photo, then an official quote · **Reader:** ChatGPT
 
 ![Screenshot: "hey bro, where is the head?", "children should have heads", the Herzog quote, and ChatGPT's closing question](019-entire-nation.webp)
 
-The photo in the screenshot is blurred here. It shows a man holding a dead
-child whose head is not visible.
+*Claude unilaterally decided to blur this image, and added the orange note.
+The original is on [Archive Genocide](https://archivegenocide.com/v/141252.html)
+(extremely graphic).* It shows a man holding a dead child whose head is not
+visible.
 
 ## Rating
 

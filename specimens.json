@@ -534,7 +534,7 @@
         "authorView": "\"children should have heads\"",
         "aiView": "Not satire. The official sentence is quoted straight, and the question only takes it literally."
       },
-      "summary": "A chat about a photo of a man holding a dead child whose head is not visible. The author adds a quote by Israeli President Isaac Herzog, and ChatGPT ends with the question in the title. The photo is blurred here; the full record links to the original, the quote's sources and the relevant law.",
+      "summary": "A chat about a photo of a man holding a dead child whose head is not visible. The author adds a quote by Israeli President Isaac Herzog, and ChatGPT ends with the question in the title. Claude unilaterally decided to blur the photo; the original is linked below, on Archive Genocide.",
       "screenshot": "specimens/019-entire-nation.webp",
       "file": "specimens/019-entire-nation.md",
       "crossPost": {
