@@ -550,20 +550,21 @@
       "date": "2026-12-25",
       "title": "Please don't lose your head",
       "author": "Mars Robertson",
-      "quote": "Children should have their heads attached to their bodies at all times. Children's Services wish to inform you that failure to comply may result in the loss of parental rights.",
+      "quote": "Children should have their heads attached to their bodies at all times. Non-compliance may lead to consequences.",
       "score": 5,
       "rung": "Institutionally absurd",
-      "reason": "A public authority issues a compliance notice requiring children's heads to stay attached, and threatens the parents if they don't.",
-      "notHigherBecause": "The notice and its authority are invented. The reality behind it is rated separately, in 019, at 9.",
+      "reason": "A compliance notice, in full safety-sign form, requires children's heads to stay attached and warns that non-compliance may lead to consequences.",
+      "notHigherBecause": "The notice is invented, and version 2 no longer names an authority. The reality behind it is rated separately, in 019, at 9.",
       "satire": {
-        "target": "Blame placed on the people least able to prevent the harm: 019's 'entire nation is responsible', carried down to one family (the AI's reading).",
+        "target": "Official language that stays calm after the worst has happened: the consequence of non-compliance is the head already gone (the AI's reading). Version 1 blamed the parents, via Children's Services.",
         "verdict": "Lands",
         "authorView": "\"FYI… Children should have heads.\"",
-        "aiView": "ChatGPT: 'You cannot show the photograph on television, but you can publish a health and safety pictogram describing exactly what happened. The satire is publishable. The reality is too disturbing.'"
+        "aiView": "ChatGPT, on version 1: 'You cannot show the photograph on television, but you can publish a health and safety pictogram describing exactly what happened. The satire is publishable. The reality is too disturbing.'"
       },
-      "summary": "A safety notice: PLEASE DON'T LOSE YOUR HEAD, a pictogram with a MAX 0 cm gap at the neck, and Children's Services threatening parents with the loss of parental rights. The author's line from 019, made official.",
+      "summary": "A safety notice: PLEASE DON'T LOSE YOUR HEAD, a pictogram with a MAX 0 cm gap at the neck, and the stock line 'Non-compliance may lead to consequences'. Version 2; version 1 had Children's Services threatening parents with the loss of parental rights.",
       "screenshot": "specimens/019b-dont-lose-your-head.webp",
-      "file": "specimens/019b-dont-lose-your-head.md"
+      "file": "specimens/019b-dont-lose-your-head.md",
+      "sourceScreenshot": "specimens/019b-dont-lose-your-head-v1.webp"
     },
     {
       "id": "019c-irony",
