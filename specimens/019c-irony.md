@@ -94,6 +94,13 @@ upgrade as if the author had said it. *Genuine* is right that the feeling
 was real. It's wrong in what it implies, that the happiness was about the
 footage.
 
+**The author's reading: the mirror image of LRO.** In a laughter retraction
+overcorrection, the user pushes back and the AI drops a word it had right.
+Here the user pushed back and the AI kept a word it had added for dramatic
+effect. Same trigger, opposite failure: one gives up too easily, the other
+holds on to its own embellishment. Neither checks the word against what the
+user actually said.
+
 **"Your emotional response is perfectly understandable."** That's
 reassurance nobody asked for. The author had already judged the response
 ("This is not normal") and was asking about the irony, not for comfort.
