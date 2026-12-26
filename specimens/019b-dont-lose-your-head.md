@@ -1,10 +1,10 @@
-# 020 — Please don't lose your head
+# 019B — Please don't lose your head
 
 **Date:** 2026-12-25 · **Author:** Mars Robertson · **Form:** a public
-notice, in safety-sign style · **Reader:** none yet · **Follows:**
+notice, in safety-sign style · **Reader:** ChatGPT (the same chat as 019) · **Next:** [019C](019c-irony.md) · **Follows:**
 [019](019-entire-nation.md)
 
-![The poster: PLEASE DON'T LOSE YOUR HEAD](020-dont-lose-your-head.webp)
+![The poster: PLEASE DON'T LOSE YOUR HEAD](019b-dont-lose-your-head.webp)
 
 **The poster.** A yellow warning band with an exclamation triangle:
 **PLEASE DON'T LOSE YOUR HEAD.** Below it, a pictogram of a girl, with a
@@ -26,6 +26,21 @@ man holding a dead child whose head is not visible. The author's words
 there were "children should have heads". That specimen sets the photo
 against a head of state's sentence: "It's an entire nation out there that is
 responsible." This poster turns the author's line into an official notice.
+
+## The AI's reading
+
+Shown the poster ("Children should have heads attached to their bodies at
+all times, bro. It's legit"), ChatGPT answered:
+
+> "And it connects directly to the **Paradox of Brutality**. You cannot show
+> the photograph on television, but you can publish a health and safety
+> pictogram describing exactly what happened. **The satire is publishable.
+> The reality is too disturbing.**"
+
+That's the sharpest line about this poster, and it's the AI's. The
+photograph in 019 had to be blurred on this site. The pictogram needed
+nothing. The "Paradox of Brutality" is presented as a known term; it isn't
+one this record can trace, and it reads as coined on the spot.
 
 ## Rating
 

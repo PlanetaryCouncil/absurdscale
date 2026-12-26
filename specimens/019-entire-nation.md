@@ -92,4 +92,4 @@ The wording typed into the chat differs slightly. Use the transcript's.
 - [005](005-bbc-spared-viewers.md): sparing the viewer. The blur above does
   the same, so this record says what it hides and links to it.
 
-**Follow-up:** the author turned "children should have heads" into a public notice: [020, Please don't lose your head](020-dont-lose-your-head.md).
+**Follow-up:** the author turned "children should have heads" into a public notice: [019B, Please don't lose your head](019b-dont-lose-your-head.md). Then the same chat turned to searching for footage: [019C, Irony](019c-irony.md).

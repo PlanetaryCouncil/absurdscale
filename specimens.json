@@ -545,8 +545,8 @@
       }
     },
     {
-      "id": "020-dont-lose-your-head",
-      "number": "020",
+      "id": "019b-dont-lose-your-head",
+      "number": "019B",
       "date": "2026-12-25",
       "title": "Please don't lose your head",
       "author": "Mars Robertson",
@@ -559,11 +559,33 @@
         "target": "Blame placed on the people least able to prevent the harm: 019's 'entire nation is responsible', carried down to one family (the AI's reading).",
         "verdict": "Lands",
         "authorView": "\"FYI… Children should have heads.\"",
-        "aiView": "It works by register: warning band, pictogram, MAX 0 cm, a polite council threat. Only the content is impossible. With 019 beside it, it has a target; alone, it reads as dark nonsense."
+        "aiView": "ChatGPT: 'You cannot show the photograph on television, but you can publish a health and safety pictogram describing exactly what happened. The satire is publishable. The reality is too disturbing.'"
       },
       "summary": "A safety notice: PLEASE DON'T LOSE YOUR HEAD, a pictogram with a MAX 0 cm gap at the neck, and Children's Services threatening parents with the loss of parental rights. The author's line from 019, made official.",
-      "screenshot": "specimens/020-dont-lose-your-head.webp",
-      "file": "specimens/020-dont-lose-your-head.md"
+      "screenshot": "specimens/019b-dont-lose-your-head.webp",
+      "file": "specimens/019b-dont-lose-your-head.md"
+    },
+    {
+      "id": "019c-irony",
+      "number": "019C",
+      "date": "2026-12-26",
+      "title": "Irony: \"I felt happy\"",
+      "author": "Mars Robertson",
+      "quote": "I couldn't find it. There were too many other hospital airstrikes. A few days ago, a follow-up report came out. I finally found the footage. I felt happy. This is not normal.",
+      "score": 8,
+      "rung": "Reality outruns satire",
+      "reason": "A hospital airstrike broadcast live couldn't be found again because there were too many other hospital airstrikes; nothing on the poster is exaggerated.",
+      "notHigherBecause": "It's composed, with a headline, a layout and a verdict in red, so it still does a poster's work. The search, the footage and the follow-up report are the author's account, not checked here.",
+      "satire": {
+        "target": "None: irony, the gap between 'a hospital hit live on TV' and 'a search result you can't find again'.",
+        "verdict": "Not satire",
+        "authorView": "\"This is not normal that I felt happy that I found the footage I was looking for… it's heartbreaking.\"",
+        "aiView": "ChatGPT got the first irony exactly ('unsearchable because it happens so frequently'), then tied the happiness to the suffering rather than to the search, and defended its own word 'genuine'. Also 8/10 on this scale."
+      },
+      "summary": "A poster: searching for hospital-airstrike footage seen live on TV, the author couldn't find it among all the others. When a follow-up report surfaced it: \"I felt happy. This is not normal.\" The relief belonged to the search, not the footage.",
+      "screenshot": "specimens/019c-irony.webp",
+      "file": "specimens/019c-irony.md",
+      "sourceScreenshot": "specimens/019c-chat.webp"
     }
   ]
 }
