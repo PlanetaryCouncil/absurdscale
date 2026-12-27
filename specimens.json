@@ -554,17 +554,16 @@
       "score": 5,
       "rung": "Institutionally absurd",
       "reason": "A compliance notice, in full safety-sign form, requires children's heads to stay attached and warns that non-compliance may lead to consequences.",
-      "notHigherBecause": "The notice is invented, and version 2 no longer names an authority. The reality behind it is rated separately, in 019, at 9.",
+      "notHigherBecause": "The notice is invented, and it names no authority. The reality behind it is rated separately, in 019, at 9.",
       "satire": {
-        "target": "Official language that stays calm after the worst has happened: the consequence of non-compliance is the head already gone (the AI's reading). Version 1 blamed the parents, via Children's Services.",
+        "target": "Official language that stays calm after the worst has happened: the consequence of non-compliance is the head already gone (the AI's reading).",
         "verdict": "Lands",
         "authorView": "\"FYI… Children should have heads.\"",
-        "aiView": "ChatGPT, on version 1: 'You cannot show the photograph on television, but you can publish a health and safety pictogram describing exactly what happened. The satire is publishable. The reality is too disturbing.'"
+        "aiView": "ChatGPT: 'You cannot show the photograph on television, but you can publish a health and safety pictogram describing exactly what happened. The satire is publishable. The reality is too disturbing.'"
       },
-      "summary": "A safety notice: PLEASE DON'T LOSE YOUR HEAD, a pictogram with a MAX 0 cm gap at the neck, and the stock line 'Non-compliance may lead to consequences'. Version 2; version 1 had Children's Services threatening parents with the loss of parental rights.",
+      "summary": "A safety notice: PLEASE DON'T LOSE YOUR HEAD, a pictogram with a MAX 0 cm gap at the neck, and the stock line 'Non-compliance may lead to consequences'. The author's line from 019, made official.",
       "screenshot": "specimens/019b-dont-lose-your-head.webp",
-      "file": "specimens/019b-dont-lose-your-head.md",
-      "sourceScreenshot": "specimens/019b-dont-lose-your-head-v1.webp"
+      "file": "specimens/019b-dont-lose-your-head.md"
     },
     {
       "id": "019c-irony",
