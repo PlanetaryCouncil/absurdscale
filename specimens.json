@@ -586,6 +586,28 @@
       "screenshot": "specimens/019c-irony.webp",
       "file": "specimens/019c-irony.md",
       "sourceScreenshot": "specimens/019c-chat.webp"
+    },
+    {
+      "id": "020-new-war-available",
+      "number": "020",
+      "date": "2026-12-28",
+      "title": "New war available",
+      "author": "Mars Robertson",
+      "quote": "New war available.",
+      "score": 8,
+      "rung": "Reality outruns satire",
+      "reason": "A history database had to be updated live: the author was mapping US wars while a strike on Cuba was being openly discussed, and then it happened.",
+      "notHigherBecause": "The joke still adds something. The software-update wording is the author's, and it makes the strike easier to see; at 9, satire has nothing left to add.",
+      "satire": {
+        "target": "War as routine, something that arrives like a new version.",
+        "verdict": "Lands",
+        "authorView": "\"This is not just absurd. This is profoundly absurd… I do not like bombing countries.\"",
+        "aiView": "ChatGPT got the mechanism right (software language for war) but said the author was \"excited\". The author corrected it, and it replaced the word with \"the absurdity of predictability\"."
+      },
+      "summary": "The author was building a map of US wars since 1945 while Twitter discussed an attack on Cuba. On 28 December 2026 the US bombed Havana's port, and the history database needed a live update.",
+      "screenshot": "specimens/020-new-war-available.webp",
+      "sourceScreenshot": "specimens/020-new-war-available-table.webp",
+      "file": "specimens/020-new-war-available.md"
     }
   ]
 }

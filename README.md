@@ -34,6 +34,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [019 — What, precisely, was this child responsible for?](specimens/019-entire-nation.md) — 9/10, Satire inadequate (proposed) · satire verdict: 409 (not satire)
 - [019B — Please don't lose your head](specimens/019b-dont-lose-your-head.md) — 5/10, Institutionally absurd (proposed) · satire verdict: lands, with [019](specimens/019-entire-nation.md) beside it
 - [019C — Irony: "I felt happy"](specimens/019c-irony.md) — 8/10, Reality outruns satire (proposed) · not satire: irony
+- [020 — New war available](specimens/020-new-war-available.md) — 8/10, Reality outruns satire (proposed) · satire verdict: lands · from the [US wars map](https://uswars.planetarycouncil.org/)
 
 ## Probing an AI (clean specimens)
 
