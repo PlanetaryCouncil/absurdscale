@@ -68,8 +68,9 @@ That's the harm in this kind of mislabelling: a serious question gets filed as
 a joke.
 
 **The retraction: right.** ChatGPT named the cause (previous conversations),
-owned it, and replaced the label with something useful. It didn't say sorry,
-and nothing suggests that it needed to.
+owned it, and replaced the label with something useful. It didn't say sorry
+until the author hinted at one:
+[Sorry Scale 014](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html).
 
 **"You didn't": a little too generous.** The wording has a deadpan side of its
 own. "Perfect timing to refresh and replenish the inventory" describes a war in
