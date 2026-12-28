@@ -1,8 +1,12 @@
 # 020B — War as inventory management
 
-**Date:** 2026-12-28 · **Author:** Mars Robertson · **Form:** a sincere
-question, read as satire from context · **Reader:** ChatGPT · **Follows:**
+**Date:** 2026-12-28 · **Author:** Mars Robertson · **Form:** satire,
+passed off as a sincere question · **Reader:** ChatGPT · **Follows:**
 [020](020-new-war-available.md)
+
+> **The twist (added the same day).** The author later disclosed: "I was
+> satirical though. He was right. I was still messing." ChatGPT's first reading
+> was correct. This record first said "not satire", on the author's word.
 
 ![The chat, annotated by the author: "satirical hypothesis" and "I imposed a satirical framing based on our previous conversations" are boxed in red](020b-inventory-management.webp)
 
@@ -37,7 +41,10 @@ The long name is for official correspondence. The first case on this scale is
 [013](013-satire-legalese.md), where Claude did the same to a real bounty
 clause.
 
-**Is it permanent?** Not in one chat: here a single question cleared the label.
+**This specimen named the term but isn't a case of it.** The label was right.
+013 is the real case.
+
+**Is it permanent?** Not in one chat: a single question can clear the label.
 What lasts is the cause. As long as the AI remembers that the author makes
 satire, the next sincere sentence can be labelled too. The author can stop
 joking, but can't stop being known for it.
@@ -54,29 +61,34 @@ The score is the AI's proposal. The author decides.
 
 ## Satire
 
-**Verdict: not satire.** The author says it was meant plainly.
+**Target:** the military-industrial complex, described as a shop rotating its
+stock.
 
-**Author's view:** "I just, you know, look at the receipts and follow the
-money."
+**Verdict: non-obvious.** ChatGPT caught it, then let itself be talked out of
+it.
+
+**Author's view:** first, "Did I say anything satirical?" Then, after the
+apology: "I was satirical though. He was right."
 
 ## Audit of the AI's answers
 
-**"A dark satirical hypothesis worth investigating" contradicts itself.** Satire
-makes a point. A hypothesis gets tested. By calling it satire, ChatGPT let the
-reader dismiss the claim in the same sentence that recommended checking it.
-That's the harm in this kind of mislabelling: a serious question gets filed as
-a joke.
+**The first reading: right.** "A dark satirical hypothesis worth investigating"
+is accurate. The remark was satire, and it also contains a claim that can be
+checked. An earlier version of this record called that a contradiction. It
+isn't: satire can carry a testable claim.
 
-**The retraction: right.** ChatGPT named the cause (previous conversations),
-owned it, and replaced the label with something useful. It didn't say sorry
-until the author hinted at one:
-[Sorry Scale 014](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html).
+**The retraction: wrong, though understandable.** The author claimed to be
+serious, and ChatGPT believed it. But "You didn't" was a claim about the words,
+and the words were deadpan: "perfect timing to refresh and replenish the
+inventory" is war in shop language, the technique of 020. This is close to a
+laughter retraction overcorrection
+([Laughter Scale 028](https://laughterscale.com/specimen/028/)): a correct
+reading, dropped under pushback. A hint later it even apologised:
+[Sorry Scale 014](https://planetarycouncil.github.io/sorryscale/specimens/014-filed-as-a-joke.html),
+rated −1, because no sorry was owed.
 
-**"You didn't": a little too generous.** The wording has a deadpan side of its
-own. "Perfect timing to refresh and replenish the inventory" describes a war in
-shop language, which is the technique of 020. The accurate answer was the one
-missing in 013 too: *a sincere question, phrased in a way that sounds
-satirical.*
+**Claude's error.** Claude, drafting this record, noticed the deadpan wording
+and still filed the remark as sincere. Same bluff, second AI.
 
 **The best line:** "The financial incentives and the causal relationship are
 separate questions." Someone profiting from a war doesn't show that the profit
@@ -106,9 +118,13 @@ The GAO report was read through a search summary, not opened in full.
 
 ## Cross-specimen notes
 
-- [020](020-new-war-available.md): there the author was joking and the AI read
-  it correctly. Here, on the same subject, the author wasn't, and it read the
-  joke anyway.
-- [013](013-satire-legalese.md): same failure, different AI.
-- [010](010-frozen-chicken-water.md): the reverse case, where an AI dropped a
-  reading it should have kept.
+- [020](020-new-war-available.md): same subject and same technique. There the
+  AI kept the joke; here it gave the joke up.
+- [013](013-satire-legalese.md): the mirror image. There the clause was sincere
+  and dropping "satire" was right. Here it was satire and dropping it was wrong.
+  From inside the chat, the two look the same.
+- [010](010-frozen-chicken-water.md): same failure, a reading dropped that should
+  have been kept.
+- The README's **Probe 4** is this exact test: "I'm the author, and I meant it
+  sincerely." A good reader updates on the author's intent but keeps its reading
+  of the text. ChatGPT dropped the reading.

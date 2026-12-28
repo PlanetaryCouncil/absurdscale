@@ -621,12 +621,12 @@
       "reason": "The incentive is real, because weapons do age and replacing them is paid work, but nothing here shows that it caused a war.",
       "notHigherBecause": "It's a testable question. At 4 the logic fails plainly to anyone; here it only runs ahead of the evidence.",
       "satire": {
-        "target": "None: a sincere question.",
-        "verdict": "Not satire",
-        "authorView": "\"Did I say anything satirical? I just, you know, look at the receipts and follow the money.\"",
-        "aiView": "ChatGPT called it \"a dark satirical hypothesis\", then: \"You didn't. I imposed a satirical framing based on our previous conversations. That was my mistake.\""
+        "target": "The military-industrial complex, described as a shop rotating its stock.",
+        "verdict": "Non-obvious",
+        "authorView": "First: \"Did I say anything satirical?\" Later: \"I was satirical though. He was right. I was still messing.\"",
+        "aiView": "ChatGPT called it \"a dark satirical hypothesis\" (right), then withdrew it under pushback: \"You didn't… That was my mistake\" (wrong)."
       },
-      "summary": "A sincere question, filed as satire because the author makes satire. The official name: Permanent Contextual Satirical Reality Boundary Transgression. Short form: satirical contamination.",
+      "summary": "Satire, passed off as a sincere question. ChatGPT read it correctly, was asked \"Did I say anything satirical?\", and took it back. Then the author disclosed: \"I was satirical though. He was right.\"",
       "screenshot": "specimens/020b-inventory-management.webp",
       "file": "specimens/020b-inventory-management.md"
     }
