@@ -35,6 +35,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [019B — Please don't lose your head](specimens/019b-dont-lose-your-head.md) — 5/10, Institutionally absurd (proposed) · satire verdict: lands, with [019](specimens/019-entire-nation.md) beside it
 - [019C — Irony: "I felt happy"](specimens/019c-irony.md) — 8/10, Reality outruns satire (proposed) · not satire: irony
 - [020 — New war available](specimens/020-new-war-available.md) — 8/10, Reality outruns satire (proposed) · satire verdict: lands · from the [US wars map](https://uswars.planetarycouncil.org/)
+- [020B — War as inventory management](specimens/020b-inventory-management.md) — 3/10, Questionable (proposed) · not satire (read as satire from context) · new term: satirical contamination
 
 ## Probing an AI (clean specimens)
 
@@ -42,6 +43,11 @@ A specimen is **dirty** when something tells the reader how to read it
 before they read it: a "satire" footer (007, 011, 012), a label the AI added
 itself (009), or the AI's memory of the author (005, 010). A dirty
 specimen shows that the label works, not that the piece does.
+
+**Satirical contamination** is the same problem in ordinary conversation: an AI
+labels a sincere statement as satire because of who said it or what was said
+earlier (013, 020B). Official name: *Permanent Contextual Satirical Reality
+Boundary Transgression* (PCSRBT).
 
 **To run a clean probe:**
 

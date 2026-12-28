@@ -88,3 +88,6 @@ spreads across a conversation.
 context. AI view (Claude, drafting this record): a clean demonstration of
 the README's "memory" and "earlier label" contamination, from inside one
 conversation.
+
+**Named later:** this is the first case of *satirical contamination*, the term
+adopted in [020B](020b-inventory-management.md).

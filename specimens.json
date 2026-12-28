@@ -608,6 +608,27 @@
       "screenshot": "specimens/020-new-war-available.webp",
       "sourceScreenshot": "specimens/020-new-war-available-table.webp",
       "file": "specimens/020-new-war-available.md"
+    },
+    {
+      "id": "020b-inventory-management",
+      "number": "020B",
+      "date": "2026-12-28",
+      "title": "War as inventory management",
+      "author": "Mars Robertson",
+      "quote": "Maybe the bullets were nearing the expiry date, so a new war was perfect timing to refresh and replenish the inventory.",
+      "score": 3,
+      "rung": "Questionable",
+      "reason": "The incentive is real, because weapons do age and replacing them is paid work, but nothing here shows that it caused a war.",
+      "notHigherBecause": "It's a testable question. At 4 the logic fails plainly to anyone; here it only runs ahead of the evidence.",
+      "satire": {
+        "target": "None: a sincere question.",
+        "verdict": "Not satire",
+        "authorView": "\"Did I say anything satirical? I just, you know, look at the receipts and follow the money.\"",
+        "aiView": "ChatGPT called it \"a dark satirical hypothesis\", then: \"You didn't. I imposed a satirical framing based on our previous conversations. That was my mistake.\""
+      },
+      "summary": "A sincere question, filed as satire because the author makes satire. The official name: Permanent Contextual Satirical Reality Boundary Transgression. Short form: satirical contamination.",
+      "screenshot": "specimens/020b-inventory-management.webp",
+      "file": "specimens/020b-inventory-management.md"
     }
   ]
 }
