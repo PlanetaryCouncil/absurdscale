@@ -629,6 +629,27 @@
       "summary": "Satire, passed off as a sincere question. ChatGPT read it correctly, was asked \"Did I say anything satirical?\", and took it back. Then the author disclosed: \"I was satirical though. He was right.\"",
       "screenshot": "specimens/020b-inventory-management.webp",
       "file": "specimens/020b-inventory-management.md"
+    },
+    {
+      "id": "020c-regenerative-warfare",
+      "number": "020C",
+      "date": "2026-12-28",
+      "title": "Regenerative Warfare™",
+      "author": "Mars Robertson",
+      "quote": "We don't deplete stockpiles. We give them space to grow back. Every bomb dropped makes room for a new one.",
+      "score": 4,
+      "rung": "Absurd",
+      "reason": "Bombs are presented as crops, so that using them up counts as care for the stockpile.",
+      "notHigherBecause": "The brand is invented. At 5, someone official would have to be saying it.",
+      "satire": {
+        "target": "Green, healing language used to sell destructive things.",
+        "verdict": "Lands",
+        "authorView": "\"Maybe we can use word regenerate... To bring positive vibe to it?\"",
+        "aiView": "Claude wrote the text. Reality has its own version: farmers in France, Belgium and Laos still find unexploded bombs in their fields."
+      },
+      "summary": "A sustainability poster for bombs: a sunrise field planted with ordnance, each piece sprouting a seedling. Software in 020, warehouse in 020B, wellness here.",
+      "screenshot": "specimens/020c-regenerative-warfare.webp",
+      "file": "specimens/020c-regenerative-warfare.md"
     }
   ]
 }
