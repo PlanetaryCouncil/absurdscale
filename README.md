@@ -39,6 +39,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [020C — Regenerative Warfare™](specimens/020c-regenerative-warfare.md) — 4/10, Absurd (proposed) · satire verdict: lands
 - [022 — "The obvious absurdity"](specimens/022-the-obvious-absurdity.md) — 5/10, Institutionally absurd (proposed) · not satire · a government press release, and the first case of *default satire contamination*
 - [022B — Administratively postponed chicken](specimens/022b-administratively-postponed-chicken.md) — 4/10, Absurd (proposed) · satire verdict: lands · "Oh, for fuck's sake."
+- [023 — "The fucking aircraft lied"](specimens/023-the-fucking-aircraft-lied.md) — 4/10, Absurd (proposed) · satire verdict: lands · love song from the perspective of a bomb
 
 ## Probing an AI (clean specimens)
 

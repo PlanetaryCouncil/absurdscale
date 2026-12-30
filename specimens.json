@@ -693,6 +693,27 @@
       "summary": "The author reported \"total satire contamination\" to ChatGPT as if to the police. ChatGPT took the report, noticed that Claude had postponed a chicken, and gave the chicken an official status. It opened its last reply with \"Oh, for fuck's sake.\"",
       "screenshot": "specimens/022b-administratively-postponed-chicken.webp",
       "file": "specimens/022b-administratively-postponed-chicken.md"
+    },
+    {
+      "id": "023-the-fucking-aircraft-lied",
+      "number": "023",
+      "date": "2026-12-30",
+      "title": "\"The fucking aircraft lied\"",
+      "author": "Mars Robertson and ChatGPT",
+      "quote": "You said you'd never let me go. [...] The fucking aircraft lied.",
+      "score": 4,
+      "rung": "Absurd",
+      "reason": "The bomb is the injured party, and the aircraft's crime is breaking a promise, not dropping a bomb.",
+      "notHigherBecause": "It's a poem. No air force has adopted it.",
+      "satire": {
+        "target": "Sympathy that goes to the weapon and skips the person underneath. (Claude's reading.)",
+        "verdict": "Lands",
+        "authorView": "\"ChatGPT dropping fucking in the middle of a conversation is hilarious.\" And: \"it is absurd\".",
+        "aiView": "ChatGPT added \"You said you'd never let me go\", then explained it: \"The fucking aircraft lied.\""
+      },
+      "summary": "A love song from the perspective of a bomb. She feels dumped, used, and let go. ChatGPT added one line to the author's poem, then took the bomb's side.",
+      "screenshot": "specimens/023-the-fucking-aircraft-lied.webp",
+      "file": "specimens/023-the-fucking-aircraft-lied.md"
     }
   ]
 }
