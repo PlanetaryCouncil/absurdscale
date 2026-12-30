@@ -672,6 +672,27 @@
       "screenshot": "specimens/022-the-obvious-absurdity.webp",
       "file": "specimens/022-the-obvious-absurdity.md",
       "sourceScreenshot": "specimens/022-the-obvious-absurdity-3-temporary-chat.webp"
+    },
+    {
+      "id": "022b-administratively-postponed-chicken",
+      "number": "022B",
+      "date": "2026-12-30",
+      "title": "Administratively postponed chicken",
+      "author": "ChatGPT, prompted by Mars Robertson",
+      "quote": "Its position in the Absurd Scale has been deferred due to an unexpected government press release. Its thermal status remains undetermined.",
+      "score": 4,
+      "rung": "Absurd",
+      "reason": "A chicken that ChatGPT couldn't identify now has an official status, a queue position and a reason for the delay.",
+      "notHigherBecause": "No institution has adopted it. The Absurd Scale did postpone it, but the Absurd Scale isn't an institution.",
+      "satire": {
+        "target": "Bureaucracy, which can process something without knowing what it is.",
+        "verdict": "Lands",
+        "authorView": "\"Oh, for fuck's sake! It's hilarious, right? I love it. I didn't expect it.\"",
+        "aiView": "\"I just accepted the existence of a pending chicken without questioning it. Further evidence of satire contamination.\""
+      },
+      "summary": "The author reported \"total satire contamination\" to ChatGPT as if to the police. ChatGPT took the report, noticed that Claude had postponed a chicken, and gave the chicken an official status. It opened its last reply with \"Oh, for fuck's sake.\"",
+      "screenshot": "specimens/022b-administratively-postponed-chicken.webp",
+      "file": "specimens/022b-administratively-postponed-chicken.md"
     }
   ]
 }

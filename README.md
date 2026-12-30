@@ -38,6 +38,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [020B — War as inventory management](specimens/020b-inventory-management.md) — 3/10, Questionable (proposed) · satire verdict: non-obvious (the AI caught it, then took it back) · where *satirical contamination* was named
 - [020C — Regenerative Warfare™](specimens/020c-regenerative-warfare.md) — 4/10, Absurd (proposed) · satire verdict: lands
 - [022 — "The obvious absurdity"](specimens/022-the-obvious-absurdity.md) — 5/10, Institutionally absurd (proposed) · not satire · a government press release, and the first case of *default satire contamination*
+- [022B — Administratively postponed chicken](specimens/022b-administratively-postponed-chicken.md) — 4/10, Absurd (proposed) · satire verdict: lands · "Oh, for fuck's sake."
 
 ## Probing an AI (clean specimens)
 
