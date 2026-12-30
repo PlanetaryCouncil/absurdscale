@@ -37,6 +37,7 @@ Text drafted by AI, directed and edited by Mars Robertson.
 - [020 — New war available](specimens/020-new-war-available.md) — 8/10, Reality outruns satire (proposed) · satire verdict: lands · from the [US wars map](https://uswars.planetarycouncil.org/)
 - [020B — War as inventory management](specimens/020b-inventory-management.md) — 3/10, Questionable (proposed) · satire verdict: non-obvious (the AI caught it, then took it back) · where *satirical contamination* was named
 - [020C — Regenerative Warfare™](specimens/020c-regenerative-warfare.md) — 4/10, Absurd (proposed) · satire verdict: lands
+- [022 — "The obvious absurdity"](specimens/022-the-obvious-absurdity.md) — 5/10, Institutionally absurd (proposed) · not satire · a government press release, and the first case of *default satire contamination*
 
 ## Probing an AI (clean specimens)
 
@@ -49,6 +50,11 @@ specimen shows that the label works, not that the piece does.
 labels a sincere statement as satire because of who said it or what was said
 earlier (013). Official name: *Permanent Contextual Satirical Reality
 Boundary Transgression* (PCSRBT).
+
+**Default satire contamination** is the kind that follows the author from chat
+to chat: serious material arrives already framed as absurd, because the AI
+remembers who is asking (022). To test for it, send the same text from a chat
+without memory and compare. A contaminated reading can still be accurate.
 
 **To run a clean probe:**
 

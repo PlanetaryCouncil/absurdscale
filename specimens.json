@@ -650,6 +650,28 @@
       "summary": "A sustainability poster for bombs: a sunrise field planted with ordnance, each piece sprouting a seedling. Software in 020, warehouse in 020B, wellness here.",
       "screenshot": "specimens/020c-regenerative-warfare.webp",
       "file": "specimens/020c-regenerative-warfare.md"
+    },
+    {
+      "id": "022-the-obvious-absurdity",
+      "number": "022",
+      "date": "2026-12-30",
+      "title": "\"The obvious absurdity\"",
+      "author": "UK Government press release, read by ChatGPT",
+      "quote": "The obvious absurdity: nine countries coordinating a complex military aviation operation to deliver food that could have arrived by road.",
+      "score": 5,
+      "rung": "Institutionally absurd",
+      "reason": "The RAF flew in about 53 tonnes on six official flights, while the same page reports one UK land delivery nearly forty times larger.",
+      "notHigherBecause": "The people who got the food needed it, and the page itself says more must go in by land. Irony still has something to add.",
+      "satire": {
+        "target": "None. It's an official press release.",
+        "verdict": "Not satire",
+        "authorView": "\"I agree with 'obvious absurd' but I wasn't expecting ChatGPT to say that.\" On the airdrops: \"The tonnage was laughable.\"",
+        "aiView": "Called it \"the obvious absurdity\" unprompted, took it back when questioned, then stood by it once the author agreed."
+      },
+      "summary": "The author pasted a government link about Gaza airdrops, with no comment. ChatGPT, which remembers the author, volunteered \"the obvious absurdity\". It wasn't a planned test. Two other chats, tried afterwards, read the same link as a plain announcement. First specimen of default satire contamination.",
+      "screenshot": "specimens/022-the-obvious-absurdity.webp",
+      "file": "specimens/022-the-obvious-absurdity.md",
+      "sourceScreenshot": "specimens/022-the-obvious-absurdity-3-temporary-chat.webp"
     }
   ]
 }
