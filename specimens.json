@@ -714,6 +714,28 @@
       "summary": "A love song from the perspective of a bomb. She feels dumped, used, and let go. ChatGPT added one line to the author's poem, then took the bomb's side.",
       "screenshot": "specimens/023-the-fucking-aircraft-lied.webp",
       "file": "specimens/023-the-fucking-aircraft-lied.md"
+    },
+    {
+      "id": "024-incidentally",
+      "number": "024",
+      "date": "2026-12-30",
+      "title": "Incidentally",
+      "author": "ChatGPT",
+      "quote": "Incidentally, the expanded Elbit dossier is now live and verified.",
+      "score": 2,
+      "rung": "Peculiar",
+      "reason": "A job someone ordered is announced as a passing remark, by the one who was ordered to do it.",
+      "notHigherBecause": "The logic holds. \"Incidentally\" can just mean \"by the way\", and the news did come after a different subject.",
+      "satire": {
+        "target": "None. It was a sincere status report.",
+        "verdict": "Not satire",
+        "authorView": "\"So next time I'm drinking tea, oh, incidentally there is a tea?\"",
+        "aiView": "First: it means \"by the way\". After pushback: 7.8/10, \"Administrative absurdity\"."
+      },
+      "summary": "Asked to update a website, ChatGPT did it and announced it with \"Incidentally\". Challenged, it scored itself 7.8/10 and wrote its own specimen, with aggravating and mitigating circumstances.",
+      "screenshot": "specimens/024-incidentally.webp",
+      "file": "specimens/024-incidentally.md",
+      "sourceScreenshot": "specimens/024-incidentally-self-score.webp"
     }
   ]
 }
