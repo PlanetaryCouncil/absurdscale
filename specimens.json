@@ -729,7 +729,7 @@
       "satire": {
         "target": "None. It was a sincere status report.",
         "verdict": "Not satire",
-        "authorView": "\"So next time I'm drinking tea, oh, incidentally there is a tea?\"",
+        "authorView": "\"So next time I'm drinking tea, oh, incidentally there is a tea?\" Later: \"I thought that incidentally means by accident.\" (It can: that is the dictionary's first meaning.)",
         "aiView": "First: it means \"by the way\". After pushback: 7.8/10, \"Administrative absurdity\"."
       },
       "summary": "Asked to update a website, ChatGPT did it and announced it with \"Incidentally\". Challenged, it scored itself 7.8/10 and wrote its own specimen, with aggravating and mitigating circumstances.",

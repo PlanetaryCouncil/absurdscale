@@ -31,6 +31,30 @@ Satire verdict: Not satire
 
 The score is the AI's proposal. The author decides.
 
+## Two meanings (added the same day)
+
+The author later explained the question:
+
+> "I thought that incidentally means by accident. Incident."
+
+That isn't a mistake about English. Merriam-Webster gives
+[both meanings](https://www.merriam-webster.com/dictionary/incidentally):
+
+1. "in an incidental manner: **not intentionally**"
+2. "by way of interjection or digression: **by the way**"
+
+ChatGPT meant the second. The author heard the first, which turns the sentence
+into: "By accident, the thing you ordered is finished." Heard that way, the tea
+comparison is exact.
+
+The dictionary itself says that *incidental* and *accidental*
+[are "sometimes confused"](https://www.merriam-webster.com/dictionary/incidental).
+ChatGPT was right that it didn't mean "accidentally **here**". It didn't mention
+that the word can mean that elsewhere.
+
+So the pushback wasn't only pressure. It came from a real second meaning. The
+score stays at 2, because it rates the sentence as it was meant.
+
 ## The self-score, audited
 
 ![ChatGPT scores itself 7.8/10 and writes its own specimen: classification, mechanism, aggravating and mitigating circumstances](024-incidentally-self-score.webp)
@@ -47,8 +71,8 @@ commissioned activity as a passing observation."
   "Drafting Freedom of Information Req...", and the reply is mostly commentary
   for that.
 - **The first defence was the better one.** ChatGPT began by explaining that the
-  word means "by the way" and doesn't mean "accidentally". That was correct. The
-  author pushed, and "correct" became "contextually rather ridiculous", then
+  word means "by the way" and doesn't mean "accidentally". That was correct, though
+  incomplete (see above). The author pushed, and "correct" became "contextually rather ridiculous", then
   7.8. No new fact arrived. See [022](022-the-obvious-absurdity.html).
 - **It didn't invent a cause.** The author suggested it had forgotten. ChatGPT
   called that plausible and added: "I cannot establish that conclusively."
