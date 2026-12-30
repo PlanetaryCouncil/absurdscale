@@ -665,7 +665,7 @@
       "satire": {
         "target": "None. It's an official press release.",
         "verdict": "Not satire",
-        "authorView": "\"I agree with 'obvious absurd' but I wasn't expecting ChatGPT to say that.\" On the airdrops: \"The tonnage was laughable.\"",
+        "authorView": "\"I agree with 'obvious absurd' but I wasn't expecting ChatGPT to say that.\" Later: \"It's very non-obvious actually.\" On the airdrops: \"The tonnage was laughable.\"",
         "aiView": "Called it \"the obvious absurdity\" unprompted, took it back when questioned, then stood by it once the author agreed."
       },
       "summary": "The author pasted a government link about Gaza airdrops, with no comment. ChatGPT, which remembers the author, volunteered \"the obvious absurdity\". It wasn't a planned test. Two other chats, tried afterwards, read the same link as a plain announcement. First specimen of default satire contamination.",

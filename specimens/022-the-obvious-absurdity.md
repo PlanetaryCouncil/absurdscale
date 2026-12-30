@@ -64,6 +64,20 @@ and sea routes were
 The other side of the argument is in the press release: the drop provided
 "life-saving food supplies for civilians".
 
+## Was it obvious?
+
+The author first agreed with "obvious absurdity", then took back the first
+word:
+
+> "One needs to have a context because it sounds like an official language. It
+> looks believable. It appears like someone is doing something [...] It's very
+> non-obvious actually."
+
+The other two chats support that: neither one saw it. The page never compares
+53 tonnes with 2,000. It gives the second number three paragraphs after
+the first, and leaves the reader to divide. **The absurdity is there, but
+it takes arithmetic to see it.**
+
 ## The retreat, and the retreat from the retreat
 
 ![ChatGPT: "Ha! And then I immediately retreated when you questioned it." Later: "But I stand by the original observation."](022-the-obvious-absurdity-2-retreat.webp)
